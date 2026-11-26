@@ -108,7 +108,7 @@ class bravo_aps_moduleDisplay : RscDisplayEmpty
 				};
 				class buttonDisarm : RscButton
 				{
-					onButtonClick = "[uiNamespace getVariable ['bravo_aps_currentObject', objNull], player, [false]] remoteExec ['bravo_fnc_apsArm']";
+					onButtonClick = "[uiNamespace getVariable ['bravo_aps_currentObject', objNull], player, [false]] call bravo_fnc_apsArm";
 					text = "Disarm APS";
 					idc = -1;
 					colorBackground[] = {0.8,0.1,0.1,0.8};
@@ -122,7 +122,7 @@ class bravo_aps_moduleDisplay : RscDisplayEmpty
 				};
 				class buttonArm : RscButton
 				{
-					onButtonClick = "[uiNamespace getVariable ['bravo_aps_currentObject', objNull], player, [true]] remoteExec ['bravo_fnc_apsArm']";
+					onButtonClick = "[uiNamespace getVariable ['bravo_aps_currentObject', objNull], player, [true]] call bravo_fnc_apsArm";
 					text = "Arm APS";
 					idc = -1;
 					colorBackground[] = {0.1,0.8,0.1,0.8};
@@ -150,7 +150,7 @@ class bravo_aps_moduleDisplay : RscDisplayEmpty
 				};
 				class buttonLoad : RscButton
 				{
-					onButtonClick = "[uiNamespace getVariable ['bravo_aps_currentObject', objNull]] remoteExec ['bravo_fnc_apsLoad']";
+					onButtonClick = "[uiNamespace getVariable ['bravo_aps_currentObject', objNull]] call bravo_fnc_apsLoad";
 					text = "Load APS";
 					idc = -1;
 					colorBackground[] = {0.1,0.8,0.1,0.8};
