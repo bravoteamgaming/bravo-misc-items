@@ -523,3 +523,6 @@
 2026-11-06
 - GEAR MISC: Sand texture for Fennek is no longer faction locked
 - GEAR MISC: added black 6Sh122
+
+2026-11-26
+- ITEMS: version > 2.9
