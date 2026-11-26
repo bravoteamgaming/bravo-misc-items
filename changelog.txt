@@ -526,3 +526,5 @@
 
 2026-11-26
 - ITEMS: version > 2.9
+- GEAR MISC: add UCP Combat Uniform
+- CBA RAILS WS: add CBA GL compatibility to XMS GL

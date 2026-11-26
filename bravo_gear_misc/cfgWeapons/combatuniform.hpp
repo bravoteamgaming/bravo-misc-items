@@ -407,6 +407,14 @@
 			uniformClass = "bravo_combatuniform_dccu_unit";
 		};
 	};
+	class bravo_combatuniform_ucp : u_i_combatuniform
+	{
+		displayName = "Combat Uniform (UCP)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_ucp_unit";
+		};
+	};
 	
 	// =================== ROLLED
 	class bravo_combatuniform_short_cce : u_i_combatuniform_shortsleeve
@@ -575,6 +583,14 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_short_dccu_unit";
+		};
+	};
+	class bravo_combatuniform_short_ucp : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (UCP/Rolled-Up)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_short_ucp_unit";
 		};
 	};
 	
@@ -764,6 +780,14 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_tactee_dccu_ws_unit";
+		};
+	};
+	class bravo_combatuniform_tactee_ucp_ws : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (UCP/Combat Shirt)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_tactee_ucp_ws_unit";
 		};
 	};
 	
@@ -967,5 +991,13 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_tshirt_dccu_ws_unit";
+		};
+	};
+	class bravo_combatuniform_tshirt_ucp_ws : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (UCP/T-Shirt)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_tshirt_ucp_ws_unit";
 		};
 	};
