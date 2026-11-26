@@ -94,10 +94,7 @@ class CfgWeapons
 	{
 		class UGL_lxWS : UGL_F
 		{
-			class GL203_lxWS : UGL_F
-			{
-				magazineWell[] = { "CBA_40mm_M203", "UGL_40x36", "CBA_40mm_EGLM" };
-			};
+			magazineWell[] = { "CBA_40mm_M203", "UGL_40x36", "CBA_40mm_EGLM" };
 		};
 	};
 	
