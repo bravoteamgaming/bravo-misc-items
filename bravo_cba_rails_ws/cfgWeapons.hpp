@@ -90,6 +90,17 @@ class CfgWeapons
 		};
 	};
 	
+	class arifle_XMS_GL_lxWS : arifle_XMS_Base_lxWS
+	{
+		class UGL_lxWS : UGL_F
+		{
+			class GL203_lxWS : UGL_F
+			{
+				magazineWell[] = { "CBA_40mm_M203", "UGL_40x36", "CBA_40mm_EGLM" };
+			};
+		};
+	};
+	
 	class Rifle_Long_Base_F : Rifle_Base_F
 	{
 		class WeaponSlotsInfo : WeaponSlotsInfo
