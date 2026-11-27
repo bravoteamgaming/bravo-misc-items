@@ -48,6 +48,10 @@
 	{
 		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_bdu_rtad_co"};
 	};
+	class bravo_gm_bdu_ucp_unit : gm_xx_army_rifleman_80_oli
+	{
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_bdu_ucp_co"};
+	};
 	
 	// ===================== NOGLOVES
 	
@@ -100,6 +104,10 @@
 	{
 		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_bdu_rtad_co"};
 	};
+	class bravo_gm_bdu_nogloves_ucp_unit : gm_xx_army_rifleman_nogloves_80_oli
+	{
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_bdu_ucp_co"};
+	};
 	
 	// =============== ROLLED
 	
@@ -151,4 +159,8 @@
 	class bravo_gm_bdu_rolled_rtad_unit : gm_xx_army_rifleman_rolled_80_oli
 	{
 		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_bdu_rtad_co"};
+	};
+	class bravo_gm_bdu_rolled_ucp_unit : gm_xx_army_rifleman_rolled_80_oli
+	{
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_bdu_ucp_co"};
 	};

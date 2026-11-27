@@ -118,6 +118,16 @@ class bravo_gm_bdu_rtad : ace_wardrobe_base_U_gloves_on
 		};
 	};
 };
+class bravo_gm_bdu_ucp : ace_wardrobe_base_U_gloves_on
+{
+	class modifiableTo
+	{
+		class bravo_gm_bdu_nogloves_ucp
+		{
+			displayName = "Remove gloves";
+		};
+	};
+};
 
 // =====================
 class bravo_gm_bdu_nogloves_des : ace_wardrobe_base_u_sleeves_down
@@ -237,6 +247,16 @@ class bravo_gm_bdu_nogloves_rtad : ace_wardrobe_base_u_sleeves_down
 		class bravo_gm_bdu_rolled_rtad
 		{};
 		class bravo_gm_bdu_rtad
+		{};
+	};
+};
+class bravo_gm_bdu_nogloves_ucp : ace_wardrobe_base_u_sleeves_down
+{
+	class modifiableTo
+	{
+		class bravo_gm_bdu_rolled_ucp
+		{};
+		class bravo_gm_bdu_ucp
 		{};
 	};
 };
@@ -360,6 +380,16 @@ class bravo_gm_bdu_rolled_rtad : ace_wardrobe_base_u_sleeves_up
 		class bravo_gm_bdu_nogloves_rtad
 		{};
 		class bravo_gm_bdu_rtad
+		{};
+	};
+};
+class bravo_gm_bdu_rolled_ucp : ace_wardrobe_base_u_sleeves_up
+{
+	class modifiableTo
+	{
+		class bravo_gm_bdu_nogloves_ucp
+		{};
+		class bravo_gm_bdu_ucp
 		{};
 	};
 };

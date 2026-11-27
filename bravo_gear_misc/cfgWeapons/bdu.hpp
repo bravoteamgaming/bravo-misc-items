@@ -111,6 +111,15 @@ class gm_ge_army_uniform_soldier_bdu_80_wdl;
 			uniformClass = "bravo_gm_bdu_rtad_unit";
 		};
 	};
+	class bravo_gm_bdu_ucp : gm_xx_uniform_soldier_bdu_80_oli
+	{
+		displayName = "Battle Dress Uniform (Gloves, UCP)";
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_bdu_ucp_co"};
+			uniformClass = "bravo_gm_bdu_ucp_unit";
+		};
+	};
 	
 	// ==================== NOGLOVES
 	
@@ -202,12 +211,20 @@ class gm_ge_army_uniform_soldier_bdu_80_wdl;
 			uniformClass = "bravo_gm_bdu_nogloves_s2k_unit";
 		};
 	};
-	class bravo_gm_bdu_nogloves_rtad : bravo_gm_bdu_s2k
+	class bravo_gm_bdu_nogloves_rtad : bravo_gm_bdu_rtad
 	{
 		displayName = "Battle Dress Uniform (RTA Digital)";
 		class ItemInfo : ItemInfo
 		{
 			uniformClass = "bravo_gm_bdu_nogloves_rtad_unit";
+		};
+	};
+	class bravo_gm_bdu_nogloves_ucp : bravo_gm_bdu_ucp
+	{
+		displayName = "Battle Dress Uniform (UCP)";
+		class ItemInfo : ItemInfo
+		{
+			uniformClass = "bravo_gm_bdu_nogloves_ucp_unit";
 		};
 	};
 	
@@ -324,5 +341,14 @@ class gm_ge_army_uniform_soldier_bdu_80_wdl;
 		{
 			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_bdu_rtad_co"};
 			uniformClass = "bravo_gm_bdu_rolled_rtad_unit";
+		};
+	};
+	class bravo_gm_bdu_rolled_ucp : gm_xx_uniform_soldier_bdu_rolled_80_oli
+	{
+		displayName = "Battle Dress Uniform (Rolled, UCP)";
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_bdu_ucp_co"};
+			uniformClass = "bravo_gm_bdu_rolled_ucp_unit";
 		};
 	};

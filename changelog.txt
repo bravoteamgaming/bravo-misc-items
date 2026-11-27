@@ -526,6 +526,6 @@
 
 2026-11-26
 - ITEMS: version > 2.9
-- GEAR MISC: add UCP Combat Uniform
+- GEAR MISC: add UCP Combat Uniform and BDU
 - CBA RAILS WS: add CBA GL compatibility to XMS GL
 - APS: fixed duplicate effects when arming, disarming, or loading APS from the Zeus module menu

@@ -382,7 +382,7 @@
 	};
 	class bravo_combatuniform_tactee_ucp_ws_unit : bravo_combatuniform_tactee_base_ws_unit
 	{
-		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\combatuniform_uvp_co.paa","\a3\characters_f\common\data\basicbody_green_co.paa"};
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\combatuniform_ucp_co.paa","\a3\characters_f\common\data\basicbody_green_co.paa"};
 	};
 	
 	// ==================== TSHIRT
