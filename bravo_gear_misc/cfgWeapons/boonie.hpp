@@ -239,3 +239,12 @@
 			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_boonie_dccu_co"};
 		};
 	};
+	class bravo_gm_boonie_ucp : gm_ge_headgear_hat_boonie_oli
+	{
+		displayName = "Boonie Hat (UCP)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_boonie_ucp_co"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_boonie_ucp_co"};
+		};
+	};
