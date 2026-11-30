@@ -54,7 +54,7 @@ class CfgVehicles
 				};
 				class bravo_mfak_ww2
 				{
-					displayName = "Unpack Bravo AFAK (WW2)";
+					displayName = "Unpack Bravo MFAK (WW2)";
 					condition = "([_target, 'bravo_mfak_ww2'] call ace_common_fnc_hasItem) && !([_target] call ace_common_fnc_isAwake)";
 					statement = "[_target, 'bravo_mfak_ww2'] call bravo_fnc_fakUnpack";
 					exceptions[] = {"isNotSwimming", "isNotInside", "notOnMap", "isNotSitting"};
@@ -63,7 +63,7 @@ class CfgVehicles
 				};
 				class bravo_mfak_early
 				{
-					displayName = "Unpack Bravo AFAK (Post-War)";
+					displayName = "Unpack Bravo MFAK (Post-War)";
 					condition = "([_target, 'bravo_mfak_early'] call ace_common_fnc_hasItem) && !([_target] call ace_common_fnc_isAwake)";
 					statement = "[_target, 'bravo_mfak_early'] call bravo_fnc_fakUnpack";
 					exceptions[] = {"isNotSwimming", "isNotInside", "notOnMap", "isNotSitting"};
@@ -72,7 +72,7 @@ class CfgVehicles
 				};
 				class bravo_mfak_modern
 				{
-					displayName = "Unpack Bravo AFAK (Modern)";
+					displayName = "Unpack Bravo MFAK (Modern)";
 					condition = "([_target, 'bravo_mfak_modern'] call ace_common_fnc_hasItem) && !([_target] call ace_common_fnc_isAwake)";
 					statement = "[_target, 'bravo_mfak_modern'] call bravo_fnc_fakUnpack";
 					exceptions[] = {"isNotSwimming", "isNotInside", "notOnMap", "isNotSitting"};
