@@ -16,15 +16,17 @@ _this spawn {
 		systemChat format ["[Bravo] Strike module: target identified and marked. Delete the module within 10 seconds to abort drop. GRID: %1", mapGridPosition _nearestTarget];
 		private _eh = addMissionEventHandler ["Draw3D", {
 			private _target = _thisArgs#0;
-			drawIcon3D [
-				"\a3\ui_f\data\IGUI\Cfg\Radar\radar_ca.paa",
-				[1, 0.2, 0.2, 1],
-				_target modelToWorldVisual [0,0,1],
-				1,
-				1,
-				0,
-				"STRIKE TARGET"
-			];
+			if (!isNull _target) then {
+				drawIcon3D [
+					"\a3\ui_f\data\IGUI\Cfg\Radar\radar_ca.paa",
+					[1, 0.2, 0.2, 1],
+					_target modelToWorldVisual [0,0,1],
+					1,
+					1,
+					0,
+					"STRIKE TARGET"
+				];
+			};
 		}, [_nearestTarget]];
 		sleep 10;
 		removeMissionEventHandler ["Draw3D", _eh];
@@ -33,6 +35,11 @@ _this spawn {
 	if (isNull _module) exitWith {
 		if _doText then {
 			systemChat "[Bravo] Strike module: module was deleted. Drop cancelled.";
+		};
+	};
+	if (isNull _nearestTarget) exitWith {
+		if _doText then {
+			systemChat "[Bravo] Strike module: target was lost. Drop cancelled.";
 		};
 	};
 

@@ -536,3 +536,6 @@
 
 2026-11-30
 - FAK: fixed MFAKs having wrong action titles
+
+2026-12-01
+- ITEMS: adjusted safety fallbacks for Precision Strike on Target module
