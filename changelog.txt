@@ -539,3 +539,6 @@
 
 2026-12-01
 - ITEMS: adjusted safety fallbacks for Precision Strike on Target module
+
+2026-12-02
+- EXTRAS: added 25% chance for units to have a randomised preexisting condition which can be diagnosed by a medic

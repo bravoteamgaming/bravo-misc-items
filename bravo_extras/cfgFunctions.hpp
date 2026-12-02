@@ -21,6 +21,8 @@ class CfgFunctions
 			class randomNadeActivate{};
 			class multiNadeDeploy{};
 			class bfAKfiredEH{};
+			class addPreexisting{};
+			class diagnosePreexisting{};
 		};
 	};
 };

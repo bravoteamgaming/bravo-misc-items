@@ -67,4 +67,16 @@ class CfgVehicles
 	{
 		weapons[] = {"bravo_clownhorn"};
 	};
+	
+	class Man;
+	class CAManBase : Man
+	{
+		class EventHandlers
+		{
+			class bravo_extras_eh
+			{
+				postInit = "if (local (_this#0)) then {_this call bravo_fnc_addPreexisting}";
+			};
+		};
+	};
 };
