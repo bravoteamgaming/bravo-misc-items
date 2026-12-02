@@ -17,9 +17,10 @@ VANILLAGUNS
 ACR 6.8
 - Add 6.8mm versions of Remington ACR
 
-TRABI SPORT
+GMCARS
 - Add P601 RS
 - Add P601 WRX
+- Add W123 AMG Hammer Prototype
 
 MUNITIONS
 - Add 40mm Skylance C-UAS (NATO) & 40mm VOG-6G77 C-UAS (RU)
@@ -61,9 +62,6 @@ SPEGUNS
 
 ZAMAK DAKAR
 - Add KamAZ Dakar Flyer Special
-
-W123 HAMMER
-- Add W123 AMG Hammer Prototype
 
 DUI CUSTOMINFO PERSIST
 - Add automatic per-server persistence framework for DUI nametags custom info

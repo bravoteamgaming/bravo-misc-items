@@ -542,3 +542,4 @@
 
 2026-12-02
 - EXTRAS: added 25% chance for units to have a randomised preexisting condition which can be diagnosed by a medic
+- TRABI SPORT, W123 HAMMER: merged into GMCARS
