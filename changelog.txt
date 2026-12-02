@@ -545,3 +545,5 @@
 - TRABI SPORT, W123 HAMMER: merged into GMCARS
 - RHS 6SH117 ARMOURED: merged into GEAR MISC
 - ITEMS: version > 2.10
+- GEAR MISC: updated names of 6SH117 armoured variants for better sorting
+- GEAR MISC: added multicam Amphibious Assault Vests

@@ -17,6 +17,15 @@
 			uniformModel = "\ef\ef_marines\ef_v_aav_diver_alt.p3d";
 		};
 	};
+	class bravo_ef_aav_diver_alt_mcam : bravo_ef_aav_diver_alt_coy
+	{
+		displayName = "Amphibious Assault Vest (Multicam/Diver/Alt)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mcam_co.paa","\ef\ef_marines\data\diving_gear_co.paa"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mcam_co.paa","\ef\ef_marines\data\diving_gear_co.paa"};
+		};
+	};
 	
 	class ef_v_aav_diver_noreb_coy : ef_v_aav_coy
 	{
@@ -29,6 +38,15 @@
 		class ItemInfo : ItemInfo
 		{
 			uniformModel = "\ef\ef_marines\ef_v_aav_diver_noreb_alt.p3d";
+		};
+	};
+	class bravo_ef_aav_diver_noreb_alt_mcam : bravo_ef_aav_diver_noreb_alt_coy
+	{
+		displayName = "Amphibious Assault Vest (Coyote Brown/Diver/No Rebreather/Alt)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mcam_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mcam_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
 		};
 	};
 	
@@ -45,6 +63,15 @@
 			uniformModel = "\ef\ef_marines\ef_v_aav_rifleman_alt.p3d";
 		};
 	};
+	class bravo_ef_aav_rifleman_alt_mcam : bravo_ef_aav_rifleman_alt_coy
+	{
+		displayName = "Amphibious Assault Vest (Coyote Brown/Rifleman/Alt)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mcam_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mcam_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		};
+	};
 	
 	class ef_v_aav_sailor_coy : ef_v_aav_coy
 	{
@@ -57,6 +84,15 @@
 		class ItemInfo : ItemInfo
 		{
 			uniformModel = "\ef\ef_marines\ef_v_aav_sailor_alt.p3d";
+		};
+	};
+	class bravo_ef_aav_sailor_alt_mcam : bravo_ef_aav_sailor_alt_coy
+	{
+		displayName = "Amphibious Assault Vest (Multicam/Sailor/Alt)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mcam_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mcam_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
 		};
 	};
 	
@@ -73,6 +109,15 @@
 			uniformModel = "\ef\ef_marines\ef_v_aav_scout_alt.p3d";
 		};
 	};
+	class bravo_ef_aav_scout_alt_mcam : bravo_ef_aav_scout_alt_coy
+	{
+		displayName = "Amphibious Assault Vest (Multicam/Scout/Alt)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mcam_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mcam_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		};
+	};
 	
 	class ef_v_aav_tl_coy : ef_v_aav_coy
 	{
@@ -85,6 +130,29 @@
 		class ItemInfo : ItemInfo
 		{
 			uniformModel = "\ef\ef_marines\ef_v_aav_tl_alt.p3d";
+		};
+	};
+	class bravo_ef_aav_tl_alt_mcam : bravo_ef_aav_tl_alt_coy
+	{
+		displayName = "Amphibious Assault Vest (Multicam/Team Leader/Alt)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mcam_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mcam_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		};
+	};
+	
+	class ef_v_aav_support_coy : ef_v_aav_coy
+	{
+		class ItemInfo;
+	};
+	class bravo_ef_aav_support_mcam : ef_v_aav_support_coy
+	{
+		displayName = "Amphibious Assault Vest (Multicam/Support)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mcam_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mcam_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
 		};
 	};
 	

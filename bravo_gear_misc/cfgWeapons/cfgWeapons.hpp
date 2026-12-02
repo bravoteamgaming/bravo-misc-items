@@ -700,6 +700,8 @@ class cfgWeapons
 	
 	#include "efmch.hpp"
 	
+	#include "6sh117.hpp"
+	
 	// =========== nightvision
 	class gm_ferod51_oli;
 	class bravo_ferod51_gen2_oli : gm_ferod51_oli

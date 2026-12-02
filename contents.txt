@@ -569,6 +569,13 @@ GEAR MISC
 	6Sh117 RPK (Armored)
 	6Sh117 SVD (Armored)
 	6Sh117 VAL/VSS (Armored)
+	Amphibious Assault Vest (Multicam/Diver/Alt)
+	Amphibious Assault Vest (Multicam/Diver/No Rebreather/Alt)
+	Amphibious Assault Vest (Multicam/Rifleman/Alt)
+	Amphibious Assault Vest (Multicam/Support)
+	Amphibious Assault Vest (Multicam/Team Leader/Alt)
+	Amphibious Assault Vest (Multicam/Sailor/Alt)
+	Amphibious Assault Vest (Multicam/Scout/Alt)
 - Enable hidden vest variants:
 	CTRG Carrier Mk. 1 (No Flag)
 	CTRG Carrier Mk. 2 (No Flag)

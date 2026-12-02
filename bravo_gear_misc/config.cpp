@@ -313,6 +313,14 @@ class CfgPatches
 			"bravo_combatfatigues_tshirt_blk_ws_unit"
 		};
 		weapons[] = {
+			"bravo_vdv_6sh117_mg_armored",
+			"bravo_vdv_6sh117_grn_armored",
+			"bravo_vdv_6sh117_rifleman_armored",
+			"bravo_vdv_6sh117_nco_armored",
+			"bravo_vdv_6sh117_nco_azart_armored",
+			"bravo_vdv_6sh117_ar_armored",
+			"bravo_vdv_6sh117_svd_armored",
+			"bravo_vdv_6sh117_val_armored",
 			"bravo_carrier_nobelt_rf_blk",
 			"bravo_carrier_nobelt_rf_rgr",
 			"bravo_carrier_nobelt_rf_brn",
@@ -1119,6 +1127,13 @@ class CfgPatches
 			"bravo_ef_ccr_rifleman_alt_coy",
 			"bravo_ef_ccr_scout_alt_coy",
 			"bravo_ef_ccr_tl_alt_coy",
+			"bravo_ef_aav_tl_alt_mcam",
+			"bravo_ef_aav_diver_alt_mcam",
+			"bravo_ef_aav_diver_noreb_alt_mcam",
+			"bravo_ef_aav_rifleman_alt_mcam",
+			"bravo_ef_aav_scout_alt_mcam",
+			"bravo_ef_aav_sailor_alt_mcam",
+			"bravo_ef_aav_support_mcam",
 			"bravo_mch_basic_cover_mcam_w",
 			"bravo_mch_basic_cover_mcam_d",
 			"bravo_mch_basic_cover_granb",
