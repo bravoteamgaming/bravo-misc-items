@@ -544,3 +544,4 @@
 - EXTRAS: added 25% chance for units to have a randomised preexisting condition which can be diagnosed by a medic
 - TRABI SPORT, W123 HAMMER: merged into GMCARS
 - RHS 6SH117 ARMOURED: merged into GEAR MISC
+- ITEMS: version > 2.10
