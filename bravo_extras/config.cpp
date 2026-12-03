@@ -259,5 +259,8 @@ bravo_extras_preexistingConditions[] = {
 	"mildly radioactive",
 	"testicular torsion",
 	"brain missing",
-	"ligma"
+	"ligma",
+	"snake in boot",
+	"baby arms",
+	"termite infestation"
 };

@@ -576,6 +576,13 @@ GEAR MISC
 	Amphibious Assault Vest (Multicam/Team Leader/Alt)
 	Amphibious Assault Vest (Multicam/Sailor/Alt)
 	Amphibious Assault Vest (Multicam/Scout/Alt)
+	Amphibious Assault Vest (MTP/Diver/Alt)
+	Amphibious Assault Vest (MTP/Diver/No Rebreather/Alt)
+	Amphibious Assault Vest (MTP/Rifleman/Alt)
+	Amphibious Assault Vest (MTP/Support)
+	Amphibious Assault Vest (MTP/Team Leader/Alt)
+	Amphibious Assault Vest (MTP/Sailor/Alt)
+	Amphibious Assault Vest (MTP/Scout/Alt)
 - Enable hidden vest variants:
 	CTRG Carrier Mk. 1 (No Flag)
 	CTRG Carrier Mk. 2 (No Flag)

@@ -547,3 +547,6 @@
 - ITEMS: version > 2.10
 - GEAR MISC: updated names of 6SH117 armoured variants for better sorting
 - GEAR MISC: added multicam Amphibious Assault Vests
+
+2026-12-03
+- GEAR MISC: added MTP AAVs
