@@ -262,5 +262,6 @@ bravo_extras_preexistingConditions[] = {
 	"ligma",
 	"snake in boot",
 	"baby arms",
-	"termite infestation"
+	"termite infestation",
+	"incel"
 };
