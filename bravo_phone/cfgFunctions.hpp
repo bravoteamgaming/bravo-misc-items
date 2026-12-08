@@ -13,6 +13,7 @@ class CfgFunctions
 			class phoneFlashlight{};
 			class phoneFlashlightLocal{};
 			class phonePhoto{};
+			class phoneInitSettings{};
 		};
 	};
 };

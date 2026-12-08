@@ -11,6 +11,7 @@ if (_sender != name player) then {
 		addCamShake [1, 1.5, 100];
 		playSoundUI ["bravo_phone\assets\vibrate.ogg", 1];
 		playSound3D ["bravo_phone\assets\vibrate.ogg", player, false, player modelToWorldVisualWorld (player selectionPosition "spine2"), 2, 1, 50];
+		playSound3D [format ["bravo_phone\assets\%1.ogg", missionNamespace getVariable ["bravo_phone_notification", ""]], player, false, player modelToWorldVisualWorld (player selectionPosition "spine2"), 1, 1, 50];
 	};
 };
 

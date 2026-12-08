@@ -554,3 +554,5 @@
 2026-12-08
 - ZEN AISKILL, FAK, MOD ENFORCER, DUI CUSTOMINFO PERSIST: tweaked CBA settings internals
 - DUI CUSTOMINFO PERSIST: added subcategory for settings
+- GEAR MISC: adjusted brightness of multicam equipment
+- PHONE: added selectable messenger alert sound (default Vibrate only)
