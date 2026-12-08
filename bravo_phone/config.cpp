@@ -21,3 +21,11 @@ class CfgPatches
 #include "cfgSounds.hpp"
 
 #include "ui\ui.hpp"
+
+class Extended_PreInit_EventHandlers
+{
+	class bravo_phone_xeh
+	{
+		init = "call bravo_fnc_phoneInitSettings";
+	};
+};
