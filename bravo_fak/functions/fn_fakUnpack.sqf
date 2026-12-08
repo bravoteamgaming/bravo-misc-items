@@ -4,7 +4,7 @@ private _data = "";
 if (_useConfig) then {
 	_data = [configFile >> "CfgWeapons" >> _fakItem, "bravo_fakContents", ""] call BIS_fnc_returnConfigEntry;
 } else {
-	_data = [_fakItem, "server"] call CBA_settings_fnc_get;
+	_data = missionNamespace getVariable [_fakItem, ""];
 };
 
 if ((_data isEqualTo "") or (_data isEqualTo "[]")) exitWith {

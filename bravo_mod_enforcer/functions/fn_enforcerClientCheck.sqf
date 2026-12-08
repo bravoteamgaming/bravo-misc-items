@@ -1,12 +1,11 @@
 if !isMultiplayer exitWith{};
 
-private _doCheck = ["bravo_enforcer_docheck", "server"] call CBA_settings_fnc_get;
-if !_doCheck exitWith{};
+if !(missionNamespace getVariable ["bravo_enforcer_docheck", false]) exitWith{};
 
 0 spawn {
 	sleep 2;
 	if !(isNull (uiNamespace getVariable ["bravo_enforcer_list", controlNull])) exitWith{}; // already running
-	private _requiredModsStr = toLowerANSI (["bravo_enforcer_modlist", "server"] call CBA_settings_fnc_get);
+	private _requiredModsStr = toLowerANSI (missionNamespace getVariable ["bravo_enforcer_modlist",""]);
 
 	/*
 	if (((_requiredModsStr select [0,1]) != "[") or ((_requiredModsStr select [) != "]")) exitWith {
