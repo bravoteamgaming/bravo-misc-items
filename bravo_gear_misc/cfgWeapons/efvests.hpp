@@ -35,6 +35,15 @@
 			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mtp_co.paa","\ef\ef_marines\data\diving_gear_co.paa"};
 		};
 	};
+	class bravo_ef_aav_diver_alt_des : bravo_ef_aav_diver_alt_coy
+	{
+		displayName = "Amphibious Assault Vest (Tan/Diver/Alt)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_des_co.paa","\ef\ef_marines\data\diving_gear_co.paa"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_des_co.paa","\ef\ef_marines\data\diving_gear_co.paa"};
+		};
+	};
 	
 	class ef_v_aav_diver_noreb_coy : ef_v_aav_coy
 	{
@@ -65,6 +74,15 @@
 		class ItemInfo : ItemInfo
 		{
 			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mtp_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		};
+	};
+	class bravo_ef_aav_diver_noreb_alt_des : bravo_ef_aav_diver_noreb_alt_coy
+	{
+		displayName = "Amphibious Assault Vest (Tan/Diver/No Rebreather/Alt)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_des_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_des_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
 		};
 	};
 	
@@ -99,6 +117,15 @@
 			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mtp_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
 		};
 	};
+	class bravo_ef_aav_rifleman_alt_des : bravo_ef_aav_rifleman_alt_coy
+	{
+		displayName = "Amphibious Assault Vest (Tan/Rifleman/Alt)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_des_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_des_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		};
+	};
 	
 	class ef_v_aav_sailor_coy : ef_v_aav_coy
 	{
@@ -129,6 +156,15 @@
 		class ItemInfo : ItemInfo
 		{
 			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mtp_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		};
+	};
+	class bravo_ef_aav_sailor_alt_des : bravo_ef_aav_sailor_alt_coy
+	{
+		displayName = "Amphibious Assault Vest (Tan/Sailor/Alt)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_des_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_des_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
 		};
 	};
 	
@@ -163,6 +199,15 @@
 			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mtp_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
 		};
 	};
+	class bravo_ef_aav_scout_alt_des : bravo_ef_aav_scout_alt_coy
+	{
+		displayName = "Amphibious Assault Vest (Tan/Scout/Alt)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_des_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_des_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		};
+	};
 	
 	class ef_v_aav_tl_coy : ef_v_aav_coy
 	{
@@ -195,6 +240,15 @@
 			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mtp_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
 		};
 	};
+	class bravo_ef_aav_tl_alt_des : bravo_ef_aav_tl_alt_coy
+	{
+		displayName = "Amphibious Assault Vest (Tan/Team Leader/Alt)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_des_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_des_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		};
+	};
 	
 	class ef_v_aav_support_coy : ef_v_aav_coy
 	{
@@ -216,6 +270,15 @@
 		class ItemInfo : ItemInfo
 		{
 			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_mtp_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		};
+	};
+	class bravo_ef_aav_support_des : ef_v_aav_support_coy
+	{
+		displayName = "Amphibious Assault Vest (Tan/Support)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_des_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\aa_vest_des_co.paa","\ef\ef_weapons\mx\data\arifle_mx_coy_co.paa"};
 		};
 	};
 	
