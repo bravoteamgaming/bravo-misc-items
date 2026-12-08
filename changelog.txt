@@ -557,3 +557,4 @@
 - GEAR MISC: adjusted brightness of multicam equipment
 - PHONE: added selectable messenger alert sound (default Vibrate only)
 - GEAR MISC: added desert tan EF AAV
+- ITEMS: version > 2.11
