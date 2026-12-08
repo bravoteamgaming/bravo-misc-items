@@ -553,3 +553,4 @@
 
 2026-12-08
 - ZEN AISKILL, FAK, MOD ENFORCER, DUI CUSTOMINFO PERSIST: tweaked CBA settings internals
+- DUI CUSTOMINFO PERSIST: added subcategory for settings
