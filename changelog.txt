@@ -561,3 +561,4 @@
 
 2026-12-09
 - CBA RAILS T1: normalised magnification of unmagnified sights
+- CBA RAILS RHS3CB: RHS multi-mode accessories can now use CBA mode switching as well as RHS

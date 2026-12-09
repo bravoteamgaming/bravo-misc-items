@@ -596,6 +596,9 @@ class CfgWeapons
 	class rhs_acc_perst3_2dp : rhs_acc_perst3
 	{
 		class ItemInfo;
+		MRT_SwitchItemNextClass = "rhs_acc_perst3_2dp_light";
+		MRT_SwitchItemPrevClass = "rhs_acc_perst3_2dp_light";
+		MRT_SwitchItemHintText = "Laser";
 	};
 	class rhs_acc_perst3_2dp_light : rhs_acc_perst3_2dp
 	{
@@ -606,11 +609,31 @@ class CfgWeapons
 				RHS_LIGHT_2DP
 			};
 		};
+		MRT_SwitchItemNextClass = "rhs_acc_perst3_2dp";
+		MRT_SwitchItemPrevClass = "rhs_acc_perst3_2dp";
+		MRT_SwitchItemHintText = "Flashlight";
+	};
+	class rhs_acc_perst3_2dp_h : rhs_acc_perst3_2dp
+	{
+		class ItemInfo;
+		MRT_SwitchItemNextClass = "rhs_acc_perst3_2dp_light_h";
+		MRT_SwitchItemPrevClass = "rhs_acc_perst3_2dp_light_h";
+		MRT_SwitchItemHintText = "Laser";
+	};
+	class rhs_acc_perst3_2dp_light_h : rhs_acc_perst3_2dp_light
+	{
+		class ItemInfo;
+		MRT_SwitchItemNextClass = "rhs_acc_perst3_2dp_h";
+		MRT_SwitchItemPrevClass = "rhs_acc_perst3_2dp_h";
+		MRT_SwitchItemHintText = "Laser";
 	};
 	
 	class rhsusf_acc_anpeq15 : acc_pointer_IR
 	{
 		class ItemInfo;
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq15_light";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq15_light";
+		MRT_SwitchItemHintText = "Laser";
 	};
 	class rhsusf_acc_anpeq15_light : rhsusf_acc_anpeq15
 	{
@@ -621,6 +644,120 @@ class CfgWeapons
 				RHS_LIGHT_RIFLE
 			};
 		};
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq15";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq15";
+		MRT_SwitchItemHintText = "Flashlight";
+	};
+	
+	class rhsusf_acc_anpeq15_sc : rhsusf_acc_anpeq15
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq15_light_sc";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq15_light_sc";
+		MRT_SwitchItemHintText = "Laser";
+	};
+	class rhsusf_acc_anpeq15_light_sc : rhsusf_acc_anpeq15_light
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq15_sc";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq15_sc";
+		MRT_SwitchItemHintText = "Flashlight";
+	};
+	class rhsusf_acc_anpeq15_h : rhsusf_acc_anpeq15
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq15_light_h";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq15_light_h";
+		MRT_SwitchItemHintText = "Laser";
+	};
+	class rhsusf_acc_anpeq15_light_h : rhsusf_acc_anpeq15_light
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq15_h";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq15_h";
+		MRT_SwitchItemHintText = "Flashlight";
+	};
+	
+	class rhsusf_acc_anpeq15_wmx : rhsusf_acc_anpeq15
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq15_wmx_light";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq15_wmx_light";
+		MRT_SwitchItemHintText = "Laser";
+	};
+	class rhsusf_acc_anpeq15_wmx_light : rhsusf_acc_anpeq15_light
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq15_wmx";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq15_wmx";
+		MRT_SwitchItemHintText = "Flashlight";
+	};
+	class rhsusf_acc_anpeq15_wmx_h : rhsusf_acc_anpeq15_wmx
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq15_wmx_light_h";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq15_wmx_light_h";
+		MRT_SwitchItemHintText = "Laser";
+	};
+	class rhsusf_acc_anpeq15_wmx_light_h : rhsusf_acc_anpeq15_wmx_light
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq15_wmx_h";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq15_wmx_h";
+		MRT_SwitchItemHintText = "Flashlight";
+	};
+	class rhsusf_acc_anpeq15_wmx_sc : rhsusf_acc_anpeq15_wmx
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq15_wmx_light_sc";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq15_wmx_light_sc";
+		MRT_SwitchItemHintText = "Laser";
+	};
+	class rhsusf_acc_anpeq15_wmx_light_sc : rhsusf_acc_anpeq15_wmx_light
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq15_wmx_sc";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq15_wmx_sc";
+		MRT_SwitchItemHintText = "Flashlight";
+	};
+	
+	class rhsusf_acc_anpeq16a : rhsusf_acc_anpeq15
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq16a_light";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq16a_light";
+		MRT_SwitchItemHintText = "Laser";
+	};
+	class rhsusf_acc_anpeq16a_light : rhsusf_acc_anpeq15_light
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq16a";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq16a";
+		MRT_SwitchItemHintText = "Flashlight";
+	};
+	class rhsusf_acc_anpeq16a_top : rhsusf_acc_anpeq16a
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq16a_light_top";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq16a_light_top";
+		MRT_SwitchItemHintText = "Laser";
+	};
+	class rhsusf_acc_anpeq16a_light_top : rhsusf_acc_anpeq16a_light
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq16a_top";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq16a_top";
+		MRT_SwitchItemHintText = "Flashlight";
+	};
+	class rhsusf_acc_anpeq16a_top_h : rhsusf_acc_anpeq16a_top
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq16a_light_top_h";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq16a_light_top_h";
+		MRT_SwitchItemHintText = "Laser";
+	};
+	class rhsusf_acc_anpeq16a_light_top_h : rhsusf_acc_anpeq16a_light_top
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq16a_top_h";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq16a_top_h";
+		MRT_SwitchItemHintText = "Flashlight";
+	};
+	class rhsusf_acc_anpeq16a_top_sc : rhsusf_acc_anpeq16a_top
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq16a_light_top_sc";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq16a_light_top_sc";
+		MRT_SwitchItemHintText = "Laser";
+	};
+	class rhsusf_acc_anpeq16a_light_top_sc : rhsusf_acc_anpeq16a_light_top
+	{
+		MRT_SwitchItemNextClass = "rhsusf_acc_anpeq16a_top_sc";
+		MRT_SwitchItemPrevClass = "rhsusf_acc_anpeq16a_top_sc";
+		MRT_SwitchItemHintText = "Flashlight";
 	};
 	
 	class UK3CB_BAF_LLM_Flashlight_Tan : ItemCore
