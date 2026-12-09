@@ -558,3 +558,6 @@
 - PHONE: added selectable messenger alert sound (default Vibrate only)
 - GEAR MISC: added desert tan EF AAV
 - ITEMS: version > 2.11
+
+2026-12-09
+- CBA RAILS T1: normalised magnification of unmagnified sights

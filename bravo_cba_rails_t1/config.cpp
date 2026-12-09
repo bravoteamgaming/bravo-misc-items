@@ -13,4 +13,4 @@ class CfgPatches
 	};
 };
 
-#include "cfgWeapons.hpp"
+#include "cfgWeapons\cfgWeapons.hpp"
