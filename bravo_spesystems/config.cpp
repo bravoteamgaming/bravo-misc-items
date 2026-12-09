@@ -1,8 +1,8 @@
 class CfgPatches
 {
-	class bravo_spehipfire
+	class bravo_spesystems
 	{
-		name = "SPE hipfire for other guns";
+		name = "SPE systems for other assets";
 		author = "NikkoJT";
 		url = "https://github.com/bravoteamgaming/bravo-misc-items";
 		requiredVersion = 2.00;
@@ -32,3 +32,7 @@ class CfgPatches
 };
 
 #include "cfgWeapons.hpp"
+
+#include "cfgVehicles.hpp"
+
+#include "cfgMagazines.hpp"

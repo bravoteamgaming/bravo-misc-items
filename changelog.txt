@@ -562,3 +562,6 @@
 2026-12-09
 - CBA RAILS T1: normalised magnification of unmagnified sights
 - CBA RAILS RHS3CB: RHS multi-mode accessories can now use CBA mode switching as well as RHS
+- SPEHIPFIRE: renamed to SPESYSTEMS
+- SPESYSTEMS: enabled Spearhead primary turret ammo HUD panel for all vehicles
+- SPESYSTEMS: assigned Spearhead warhead type info to many vehicle magazines
