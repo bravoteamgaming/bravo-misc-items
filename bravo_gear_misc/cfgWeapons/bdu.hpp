@@ -120,6 +120,15 @@ class gm_ge_army_uniform_soldier_bdu_80_wdl;
 			uniformClass = "bravo_gm_bdu_ucp_unit";
 		};
 	};
+	class bravo_gm_bdu_w81 : gm_xx_uniform_soldier_bdu_80_oli
+	{
+		displayName = "Battle Dress Uniform (Gloves, M81 Winter Exp.)";
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_bdu_w81_co"};
+			uniformClass = "bravo_gm_bdu_w81_unit";
+		};
+	};
 	
 	// ==================== NOGLOVES
 	
@@ -225,6 +234,14 @@ class gm_ge_army_uniform_soldier_bdu_80_wdl;
 		class ItemInfo : ItemInfo
 		{
 			uniformClass = "bravo_gm_bdu_nogloves_ucp_unit";
+		};
+	};
+	class bravo_gm_bdu_nogloves_w81 : bravo_gm_bdu_w81
+	{
+		displayName = "Battle Dress Uniform (M81 Winter Exp.)";
+		class ItemInfo : ItemInfo
+		{
+			uniformClass = "bravo_gm_bdu_nogloves_w81_unit";
 		};
 	};
 	
@@ -350,5 +367,14 @@ class gm_ge_army_uniform_soldier_bdu_80_wdl;
 		{
 			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_bdu_ucp_co"};
 			uniformClass = "bravo_gm_bdu_rolled_ucp_unit";
+		};
+	};
+	class bravo_gm_bdu_rolled_w81 : gm_xx_uniform_soldier_bdu_rolled_80_oli
+	{
+		displayName = "Battle Dress Uniform (Rolled, M81 Winter Exp.)";
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_bdu_w81_co"};
+			uniformClass = "bravo_gm_bdu_rolled_w81_unit";
 		};
 	};

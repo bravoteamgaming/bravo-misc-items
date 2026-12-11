@@ -138,6 +138,11 @@
 		displayName = "PASGT (RTA Digital)";
 		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_rhs_m97_rtad_co"};
 	};
+	class bravo_pasgt_w81 : rhssaf_helmet_m97_oakleaf
+	{
+		displayName = "PASGT (M81 Winter Exp.)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_rhs_m97_w81_co"};
+	};
 	
 	// ============= ESS
 	class rhssaf_helmet_m97_oakleaf_black_ess;
@@ -230,6 +235,11 @@
 	{
 		displayName = "PASGT (RTA Digital/ESS)";
 		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_rhs_m97_rtad_co","\rhssaf\addons\rhssaf_t_headgear_m97\data\rhssaf_m97_ess_black_co.paa"};
+	};
+	class bravo_pasgt_w81_ess : rhssaf_helmet_m97_oakleaf_black_ess
+	{
+		displayName = "PASGT (M81 Winter Exp./ESS)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_rhs_m97_w81_co","\rhssaf\addons\rhssaf_t_headgear_m97\data\rhssaf_m97_ess_black_co.paa"};
 	};
 	
 	// ===================== ESS BARE
@@ -324,6 +334,11 @@
 		displayName = "PASGT (RTA Digital/ESS Bare)";
 		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_rhs_m97_rtad_co","\rhssaf\addons\rhssaf_t_headgear_m97\data\rhssaf_m97_ess_black_co.paa"};
 	};
+	class bravo_pasgt_w81_ess_bare : rhssaf_helmet_m97_oakleaf_black_ess_bare
+	{
+		displayName = "PASGT (M81 Winter Exp./ESS Bare)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_rhs_m97_w81_co","\rhssaf\addons\rhssaf_t_headgear_m97\data\rhssaf_m97_ess_black_co.paa"};
+	};
 	
 	// ================= RHINO
 	class rhsgref_helmet_pasgt_woodland_rhino;
@@ -416,4 +431,9 @@
 	{
 		displayName = "PASGT (RTA Digital/Rhino)";
 		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_rhs_m97_rtad_co"};
+	};
+	class bravo_pasgt_w81_rhino : rhsgref_helmet_pasgt_woodland_rhino
+	{
+		displayName = "PASGT (M81 Winter Exp./Rhino)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_rhs_m97_w81_co"};
 	};

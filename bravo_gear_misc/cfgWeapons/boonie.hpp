@@ -248,3 +248,12 @@
 			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_boonie_ucp_co"};
 		};
 	};
+	class bravo_gm_boonie_w81 : gm_ge_headgear_hat_boonie_oli
+	{
+		displayName = "Boonie Hat (M81 Winter Exp.)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_boonie_w81_co"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_boonie_w81_co"};
+		};
+	};

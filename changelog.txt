@@ -568,3 +568,4 @@
 
 2026-12-11
 - MUNITIONS: added AAV-9, Badger IFV, BMD-4M, BM2-T Bumerang-BM variants with anti-aircraft infrared tracking sensor for main gun and coax
+- GEAR MISC: added M81 Winter Experimental PASGT, BDU, CU, Boonie

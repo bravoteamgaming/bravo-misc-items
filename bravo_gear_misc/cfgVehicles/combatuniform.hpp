@@ -199,6 +199,10 @@
 	{
 		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\combatuniform_ucp_co.paa"};
 	};
+	class bravo_combatuniform_w81_unit : i_soldier_universal_f
+	{
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\combatuniform_w81_co.paa"};
+	};
 	
 	// ================== ROLLED
 	class bravo_combatuniform_short_base_unit : i_soldier_universal_f
@@ -294,6 +298,10 @@
 	{
 		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\combatuniform_ucp_co.paa"};
 	};
+	class bravo_combatuniform_short_w81_unit : bravo_combatuniform_short_base_unit
+	{
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\combatuniform_w81_co.paa"};
+	};
 	
 	// ============== TACTEE
 	class bravo_combatuniform_tactee_cce_ws_unit : bravo_combatuniform_tactee_base_ws_unit
@@ -383,6 +391,10 @@
 	class bravo_combatuniform_tactee_ucp_ws_unit : bravo_combatuniform_tactee_base_ws_unit
 	{
 		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\combatuniform_ucp_co.paa","\a3\characters_f\common\data\basicbody_green_co.paa"};
+	};
+	class bravo_combatuniform_tactee_w81_ws_unit : bravo_combatuniform_tactee_base_ws_unit
+	{
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\combatuniform_w81_co.paa","\a3\characters_f\common\data\basicbody_green_co.paa"};
 	};
 	
 	// ==================== TSHIRT
@@ -489,6 +501,10 @@
 	class bravo_combatuniform_tshirt_ucp_ws_unit : bravo_combatuniform_tshirt_base_ws_unit
 	{
 		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\combatuniform_ucp_co.paa","\UK3CB_Factions\addons\UK3CB_Factions_MEC\data\mec_tshirt_brown_03_co.paa"};
+	};
+	class bravo_combatuniform_tshirt_w81_ws_unit : bravo_combatuniform_tshirt_base_ws_unit
+	{
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\combatuniform_w81_co.paa","a3\Characters_F_Enoch\Uniforms\Data\I_L_Uniform_01_tshirt_olive_1_co.paa"};
 	};
 	
 	// ========================== CUT

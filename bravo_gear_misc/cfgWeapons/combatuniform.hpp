@@ -415,6 +415,14 @@
 			uniformClass = "bravo_combatuniform_ucp_unit";
 		};
 	};
+	class bravo_combatuniform_w81 : u_i_combatuniform
+	{
+		displayName = "Combat Uniform (M81 Winter Exp.)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_w81_unit";
+		};
+	};
 	
 	// =================== ROLLED
 	class bravo_combatuniform_short_cce : u_i_combatuniform_shortsleeve
@@ -591,6 +599,14 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_short_ucp_unit";
+		};
+	};
+	class bravo_combatuniform_short_w81 : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (M81 Winter Exp./Rolled-Up)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_short_w81_unit";
 		};
 	};
 	
@@ -788,6 +804,14 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_tactee_ucp_ws_unit";
+		};
+	};
+	class bravo_combatuniform_tactee_w81_ws : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (M81 Winter Exp./Combat Shirt)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_tactee_w81_ws_unit";
 		};
 	};
 	
@@ -999,5 +1023,13 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_tshirt_ucp_ws_unit";
+		};
+	};
+	class bravo_combatuniform_tshirt_w81_ws : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (M81 Winter Exp./T-Shirt)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_tshirt_w81_ws_unit";
 		};
 	};
