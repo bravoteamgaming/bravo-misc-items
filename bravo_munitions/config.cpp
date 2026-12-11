@@ -26,17 +26,37 @@ class CfgPatches
 			"bravo_zsu39_airburst",
 			"bravo_cheetah_airburst_t",
 			"bravo_cheetah_airburst",
-			"bravo_gepard1a1_airburst"
+			"bravo_gepard1a1_airburst",
+			"bravo_badger_ifv_irt",
+			"bravo_badger_ifv_irt_t",
+			"bravo_bm2t_bumerang_irt",
+			"bravo_bm2t_bumerang_irt_t",
+			"bravo_bmd4_irt_vdv",
+			"bravo_bmd4a_irt_vdv",
+			"bravo_aav9_irt_wdl",
+			"bravo_aav9_irt_des"
 		};
 		weapons[] = {
 			"bravo_fgm202",
-			"bravo_fgm202_used"
+			"bravo_fgm202_used",
+			"bravo_mag58_coax_mem3_irt",
+			"bravo_cannon_40mm_bushmaster_irt",
+			"bravo_lmg_coax_ext_irt",
+			"bravo_lmg_coax_aav9_irt",
+			"bravo_cannon_30mm_stalker_irt",
+			"bravo_cannon_30mm_aav9_irt",
+			"bravo_cannon_100mm_2a70_irt",
+			"bravo_cannon_30mm_2a72_irt",
+			"bravo_pkt_bmd_coax_irt"
 		};
 		skipWhenMissingDependencies = 1;
 	};
 };
 
-#include "cfgWeapons.hpp"
+class SensorTemplateIR;
+class SensorTemplateVisual;
+
+#include "cfgWeapons\cfgWeapons.hpp"
 
 #include "cfgMagazines.hpp"
 

@@ -79,11 +79,6 @@
 		DLC = "Expansion";
 	};
 	
-	class apc_tracked_02_base_f;
-	class o_apc_tracked_02_base_f : apc_tracked_02_base_f
-	{
-		class Turrets;
-	};
 	class o_apc_tracked_02_aa_f : o_apc_tracked_02_base_f
 	{
 		class Turrets : Turrets
@@ -120,7 +115,6 @@
 	};
 	
 	// just radar for Nyx
-	class Tank_F;
 	class LT_01_base_F : Tank_F
 	{
 		class EventHandlers;

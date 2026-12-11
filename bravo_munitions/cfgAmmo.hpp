@@ -1,6 +1,3 @@
-class SensorTemplateIR;
-class SensorTemplateVisual;
-
 class CfgAmmo
 {
 	class g_40mm_he;

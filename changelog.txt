@@ -565,3 +565,6 @@
 - SPEHIPFIRE: renamed to SPESYSTEMS
 - SPESYSTEMS: enabled Spearhead primary turret ammo HUD panel for all vehicles
 - SPESYSTEMS: assigned Spearhead warhead type info to many vehicle magazines
+
+2026-12-11
+- MUNITIONS: added AAV-9, Badger IFV, BMD-4M, BM2-T Bumerang-BM variants with anti-aircraft infrared tracking sensor for main gun and coax

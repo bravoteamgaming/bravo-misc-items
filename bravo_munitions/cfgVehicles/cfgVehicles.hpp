@@ -75,5 +75,19 @@ class CfgVehicles
 		explosive = "bravo_trapped_gun_mine_ww2allied_ammo";
 	};
 	
+	class tank;
+	class tank_f : tank
+	{
+		class turrets;
+	};
+	
+	class apc_tracked_02_base_f;
+	class o_apc_tracked_02_base_f : apc_tracked_02_base_f
+	{
+		class Turrets;
+	};
+	
 	#include "airburst.hpp"
+	
+	#include "ifvirt.hpp"
 };
