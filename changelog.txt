@@ -572,3 +572,6 @@
 
 2026-12-13
 - EXTRAS: fixed an issue where preexisting conditions weren't properly regenerated on respawning units
+
+2026-12-14
+- GEAR MISC: removed NV mode from KAT NVG slot armbands

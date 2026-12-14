@@ -386,3 +386,9 @@
 			hiddenSelectionsTextures[] = {};
 		};
 	};
+	
+	class ACE_NVGoggles_WP;
+	class kat_armband_red_cross_nvg : ACE_NVGoggles_WP
+	{
+		visionMode[] = {"Normal"};
+	};
