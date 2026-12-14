@@ -575,3 +575,4 @@
 
 2026-12-14
 - GEAR MISC: removed NV mode from KAT NVG slot armbands
+- GEAR MISC: adjusted texture of M81 Winter Exp. PASGT
