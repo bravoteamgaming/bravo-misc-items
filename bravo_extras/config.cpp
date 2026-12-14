@@ -263,5 +263,12 @@ bravo_extras_preexistingConditions[] = {
 	"snake in boot",
 	"baby arms",
 	"termite infestation",
-	"incel"
+	"incel",
+	"black mould",
+	"technocyte infestation",
+	"headlice",
+	"zero swag",
+	"total eclipse of the heart",
+	"gephyrophobia",
+	"jungle fever"
 };

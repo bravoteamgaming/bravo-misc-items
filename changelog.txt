@@ -577,3 +577,4 @@
 - GEAR MISC: removed NV mode from KAT NVG slot armbands
 - GEAR MISC: adjusted texture of M81 Winter Exp. PASGT
 - ITEMS: version > 2.12
+- EXTRAS: more preexisting conditions
