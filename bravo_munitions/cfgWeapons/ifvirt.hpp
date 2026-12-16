@@ -163,7 +163,7 @@
 	};
 	
 	class ef_lmg_coax_aav9;
-	class bravo_lmg_coax_aav9_irt : lmg_coax_ext
+	class bravo_lmg_coax_aav9_irt : ef_lmg_coax_aav9
 	{
 		WEAPON_DATA_IRT
 		displayName = "M240 IRT";

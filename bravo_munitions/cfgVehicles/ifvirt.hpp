@@ -528,6 +528,7 @@
 		receiveRemoteTargets = 1;
 		reportRemoteTargets = 1;
 		reportOwnPosition = 1;
+		radarType = 2;
 		class Components : Components
 		{
 			class SensorsManagerComponent

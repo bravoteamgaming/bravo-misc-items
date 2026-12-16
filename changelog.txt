@@ -578,3 +578,7 @@
 - GEAR MISC: adjusted texture of M81 Winter Exp. PASGT
 - ITEMS: version > 2.12
 - EXTRAS: more preexisting conditions
+
+2026-12-16
+- MUNITIONS: fixed an issue with the AAV-9 IRT coax
+- MUNITIONS: added AAV-9A1 Echelon Air Defense with datalink, airburst HE, IRT, limited drone radar, and gunnery radar
