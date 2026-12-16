@@ -413,6 +413,15 @@ class CfgMagazines
 		displayNameShort = "AB";
 		ammo = "bravo_shell_35x228_airburst";
 	};
+	
+	class ef_120rnd_50mm_HE_shells_Tracer_Red;
+	class bravo_120rnd_50mm_airburst : ef_120rnd_50mm_HE_shells_Tracer_Red
+	{
+		descriptionShort = "Caliber: 50mm HE Airburst<br />Rounds: 120<br />Used in: Cannon 50mm";
+		displayName = "50 mm Airburst";
+		displayNameShort = "AB";
+		ammo = "bravo_shell_50mm_airburst";
+	};
 };
 class CfgMagazineWells
 {

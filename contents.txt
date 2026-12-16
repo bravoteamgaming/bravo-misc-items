@@ -37,6 +37,7 @@ MUNITIONS
 - Add passive laser sensor/camera pod pylon (2 types)
 - Add variants of Cheetah, Tigris, and Gepard 1A1 equipped with EF airburst rounds and drone radar, and add drone radar to Nyx Radar
 - Add variants of Badger, BMD-4M, BM-2T Bumerang-BM, and AAV-9 equipped with anti-aircraft IRT
+- Add variant of AAV-9A1 equipped with anti-aircraft IRT, gunnery radar, anti-drone radar, and datalink
 
 EXTRAS
 - Add Steyr HS-50/20 (20mm conversion of 12.7mm HS-50)

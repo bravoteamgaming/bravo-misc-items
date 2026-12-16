@@ -603,4 +603,17 @@ class CfgAmmo
 		};
 	};
 	
+	class ef_b_50mm_he;
+	class bravo_shell_50mm_airburst : ef_b_50mm_he
+	{
+		EF_AirburstDistance = 12;
+		class EventHandlers
+		{
+			class bravo_munitions
+			{
+				fired = "_this call EF_fnc_airburst";
+			};
+		};
+	};
+	
 };

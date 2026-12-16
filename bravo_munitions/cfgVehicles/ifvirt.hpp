@@ -1,6 +1,6 @@
 	#define SENSOR_PARAMS_IRT\
 		maxTrackableSpeed = 138.9;\
-		minTrackableATL = 10;\
+		minTrackableATL = 5;\
 		sensorPosition = "gunnerview";\
 		animDirection = "maingun";\
 		angleRangeVertical = 20;\
@@ -8,13 +8,32 @@
 		typeRecognitionDistance = 0;\
 		class AirTarget\
 		{\
-			minRange = 2500;\
+			minRange = 2000;\
 			maxRange = 2500;\
 		};\
 		class GroundTarget\
 		{\
-			minRange = 2000;\
+			minRange = 1500;\
 			maxRange = 2000;\
+		};\
+		
+	#define SENSOR_PARAMS_GUNRADAR\
+		maxTrackableSpeed = 200;\
+		minTrackableATL = 10;\
+		sensorPosition = "gunnerview";\
+		animDirection = "maingun";\
+		angleRangeVertical = 20;\
+		angleRangeHorizontal = 20;\
+		typeRecognitionDistance = 2000;\
+		class AirTarget\
+		{\
+			minRange = 3000;\
+			maxRange = 3500;\
+		};\
+		class GroundTarget\
+		{\
+			minRange = 2000;\
+			maxRange = 2500;\
 		};\
 		
 	class Wheeled_APC;
@@ -477,6 +496,87 @@
 	{
 		crew = "EF_B_Marine_Crew_Wdl";
 		editorPreview = "\ef\ef_data\editorpreviews\cfgvehicles\EF_B_AAV9_MJTF_Wdl.jpg";
+		faction = "EF_B_MJTF_Wdl";
+		typicalCargo[] = {"EF_B_Marine_Crew_Wdl"};
+	};
+	
+	class ef_aav9_50mm_base : ef_aav9_base
+	{
+		class Components;
+		class Turrets : Turrets
+		{
+			class MainTurret;
+			class CargoGunner_3;
+			class CargoGunner_4;
+			class CargoGunner_5;
+			class CargoGunner_6;
+		};
+		class EventHandlers;
+	};
+	class bravo_aav9a1_ead_des : ef_aav9_50mm_base
+	{
+		scope = 2;
+		scopeCurator = 2;
+		side = 1;
+		displayName = "AAV-9A1 Echelon Air Defense";
+		displayNameShort = "AAV-9A1 EAD";
+		crew = "EF_B_Marine_Crew_Des";
+		editorPreview = "\ef\ef_data\editorpreviews\cfgvehicles\EF_B_AAV9_50mm_MJTF_Des.jpg";
+		faction = "EF_B_MJTF_Des";
+		typicalCargo[] = {"EF_B_Marine_Crew_Des"};
+		lockDetectionSystem = "4 + 8";
+		receiveRemoteTargets = 1;
+		reportRemoteTargets = 1;
+		reportOwnPosition = 1;
+		class Components : Components
+		{
+			class SensorsManagerComponent
+			{
+				class Components
+				{
+					class IRTSensorComponent : SensorTemplateIR
+					{
+						SENSOR_PARAMS_IRT
+					};
+					class DatalinkSensorComponent : SensorTemplateDataLink
+					{
+						allowsMarking = 0;
+					};
+					class ActiveRadarSensorComponent : SensorTemplateActiveRadar
+					{
+						SENSOR_PARAMS_GUNRADAR
+					};
+				};
+			};
+		};
+		class Turrets : Turrets
+		{
+			class MainTurret : MainTurret
+			{
+				weapons[] = {"bravo_cannon_50mm_AAV9_irt","bravo_LMG_coax_AAV9_irt"};
+				magazines[] = {"bravo_120rnd_50mm_airburst","EF_50Rnd_50mm_APFSDS_shells_Tracer_Red","bravo_120rnd_50mm_airburst","EF_50Rnd_50mm_APFSDS_shells_Tracer_Red","EF_600Rnd_762x51_Belt_Red","EF_600Rnd_762x51_Belt_Red","EF_600Rnd_762x51_Belt_Red"};
+			};
+			class CargoGunner_3 : CargoGunner_3
+			{};
+			class CargoGunner_4 : CargoGunner_4
+			{};
+			class CargoGunner_5 : CargoGunner_5
+			{};
+			class CargoGunner_6 : CargoGunner_6
+			{};
+		};
+		class eventhandlers : EventHandlers
+		{
+			class bravo_munitions
+			{
+				postInit = "[_this#0,2500,'maingun'] call EF_fnc_antiDroneRadar";
+			};
+		};
+	};
+	class bravo_aav9a1_ead_wdl : bravo_aav9a1_ead_des
+	{
+		crew = "EF_B_Marine_Crew_Wdl";
+		editorPreview = "\ef\ef_data\editorpreviews\cfgvehicles\EF_B_AAV9_50mm_MJTF_Wdl.jpg";
 		faction = "EF_B_MJTF_Wdl";
 		typicalCargo[] = {"EF_B_Marine_Crew_Wdl"};
 	};

@@ -34,7 +34,9 @@ class CfgPatches
 			"bravo_bmd4_irt_vdv",
 			"bravo_bmd4a_irt_vdv",
 			"bravo_aav9_irt_wdl",
-			"bravo_aav9_irt_des"
+			"bravo_aav9_irt_des",
+			"bravo_aav9a1_ead_wdl",
+			"bravo_aav9a1_ead_des"
 		};
 		weapons[] = {
 			"bravo_fgm202",
@@ -47,6 +49,7 @@ class CfgPatches
 			"bravo_cannon_30mm_aav9_irt",
 			"bravo_cannon_100mm_2a70_irt",
 			"bravo_cannon_30mm_2a72_irt",
+			"bravo_cannon_50mm_aav9_irt",
 			"bravo_pkt_bmd_coax_irt"
 		};
 		skipWhenMissingDependencies = 1;
@@ -55,6 +58,8 @@ class CfgPatches
 
 class SensorTemplateIR;
 class SensorTemplateVisual;
+class SensorTemplateDataLink;
+class SensorTemplateActiveRadar;
 
 #include "cfgWeapons\cfgWeapons.hpp"
 

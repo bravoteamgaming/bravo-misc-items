@@ -137,6 +137,30 @@
 		displayName = "Autocannon 30mm IRT";
 		ballisticsComputer = "2 + 4 + 16";
 	};
+	class ef_autocannon_50mm_aav9 : autocannon_30mm
+	{
+		class AP;
+		class HE;
+	};
+	class bravo_cannon_50mm_aav9_irt : ef_autocannon_50mm_aav9
+	{
+		class AP : AP
+		{
+			WEAPON_DATA_IRT
+			displayName = "Autocannon 50mm IRT";
+			ballisticsComputer = "2 + 4 + 16";
+		};
+		class HE : HE
+		{
+			WEAPON_DATA_IRT
+			displayName = "Autocannon 50mm IRT";
+			ballisticsComputer = "2 + 4 + 16";
+			magazines[] = {"EF_120Rnd_50mm_HE_shells_Tracer_Red", "bravo_120rnd_50mm_airburst"};
+		};
+		WEAPON_DATA_IRT
+		displayName = "Autocannon 50mm IRT";
+		ballisticsComputer = "2 + 4 + 16";
+	};
 	
 	class ef_lmg_coax_aav9;
 	class bravo_lmg_coax_aav9_irt : lmg_coax_ext
