@@ -28,6 +28,12 @@ class cfgSounds
 		sound[] = { "\bravo_extras\assets\cashkaching.ogg", 5, 1, 100 };
 		titles[] = {};
 	};
+	class bravo_chrismasnade_sound
+	{
+		name = "So Here It Is";
+		sound[] = { "\bravo_extras\assets\sohereitis.ogg", 5, 1, 100 };
+		titles[] = {};
+	};
 };
 
 class cfgSoundSets
@@ -40,6 +46,10 @@ class cfgSoundSets
 	class bravo_soundset_cashkaching : GrenadeHe_Exp_SoundSet
 	{
 		soundShaders[] = {"bravo_soundshader_cashkaching"};
+	};
+	class bravo_soundset_chrismasNade : GrenadeHe_Exp_SoundSet
+	{
+		soundShaders[] = {"bravo_soundshader_chrismasNade"};
 	};
 };
 
@@ -55,5 +65,10 @@ class cfgSoundShaders
 	{
 		rangeCurve[] = {{0,1},{100,0.1},{500,0},{2200,0}};
 		samples[] = {{"\bravo_extras\assets\cashkaching.ogg",1}};
+	};
+	class bravo_soundshader_chrismasNade : GrenadeHe_midExp_SoundShader
+	{
+		rangeCurve[] = {{0,1},{100,0.8},{500,0.2},{2200,0}};
+		samples[] = {{"\bravo_extras\assets\merryfuckingchrismas.ogg",1}};
 	};
 };

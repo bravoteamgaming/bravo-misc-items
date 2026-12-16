@@ -50,6 +50,7 @@ EXTRAS
 - Add Grenade of Several Possibilities
 - Add Grenade of More Grenades
 - Add 25% chance for each unit to have a randomised preexisting condition
+- Add Grenade of Joyous Celebration
 
 BFT
 - Add Force Tracker monitor system (displays Force Tracker markers if player has a GPS or is in a vehicle)

@@ -46,7 +46,11 @@ class CfgWeapons
 		{
 			magazines[] = {"bravo_multiNade"};
 		};
-		muzzles[] += { "bravo_saxbomb_muzzle", "bravo_randomNade_muzzle", "bravo_multiNade_muzzle"};
+		class bravo_chrismasNade_muzzle : ThrowMuzzle
+		{
+			magazines[] = {"bravo_chrismasNade"};
+		};
+		muzzles[] += { "bravo_saxbomb_muzzle", "bravo_randomNade_muzzle", "bravo_multiNade_muzzle", "bravo_chrismasNade_muzzle"};
 	};
 	/*
 	class rhs_weap_TOW_launcher;

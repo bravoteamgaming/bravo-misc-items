@@ -23,6 +23,7 @@ class CfgFunctions
 			class bfAKfiredEH{};
 			class addPreexisting{};
 			class diagnosePreexisting{};
+			class chrismasNadeInit{};
 		};
 	};
 };

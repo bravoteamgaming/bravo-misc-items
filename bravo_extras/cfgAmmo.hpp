@@ -263,4 +263,80 @@ class CfgAmmo
 	{
 		caliber = 6;
 	};
+	
+	class bravo_chrismasNade_ammo : GrenadeHand
+	{
+		timeToLive = 10;
+		explosionTime = 9.45;
+		indirectHit = 0;
+		explosionForceCoef = 0;
+		indirectHitRange = 0;
+		hit = 0;
+		suppressionRadiusHit = 0;
+		ace_frag_skip = 1;
+		explosionEffects = "";
+		explosionSoundEffect = "";
+		explosive = 0;
+		soundSetExplosion[] = {"bravo_soundset_chrismasnade"};
+		submunitionConeType[] = {"random", 4};
+		submunitionConeAngle = 360;
+		deleteParentWhenTriggered = 0;
+		submunitionParentSpeedCoef = 0.5;
+		model = "\A3\Props_F_Orange\Humanitarian\Supplies\Orange_01_F.p3d";
+		submunitionInitialOffset[] = {0.2, 0.2, 0};
+		submunitionDirectionType = "SubmunitionAutoLeveling";
+		triggerOnImpact = 1;
+		submunitionAmmo = "bravo_chrismasnade_deploy";
+		submunitionInitSpeed = 1;
+		craterEffects = "";
+		class camShakeExplode
+		{
+			distance = 0;
+			duration = 0;
+			frequency = 0;
+			power = 0;
+		};
+		class eventHandlers
+		{
+			class bravo_eh
+			{
+				init = "_this spawn bravo_fnc_chrismasNadeInit";
+			};
+		};
+	};
+	class bravo_chrismasNade_deploy : GrenadeHand
+	{
+		timeToLive = 3;
+		explosionTime = 2.2;
+		explosive = 1;
+		indirectHit = 28000;
+		explosionForceCoef = 3000;
+		indirectHitRange = 60;
+		hit = 30000;
+		ace_frag_classes[] = {"ace_frag_large","ace_frag_large","ace_frag_large_HD","ace_frag_large_HD","ace_frag_huge_HD","ace_frag_huge_HD","ace_frag_huge_HD"};
+		model = "\A3\Props_F_Orange\Humanitarian\Supplies\Orange_01_F.p3d";
+		ace_frag_gurney_c = 2320;
+		ace_frag_charge = 87000;
+		ace_frag_gurney_k = 0.5;
+		ace_frag_metal = 140000;
+		suppressionRadiusHit = 250;
+		ace_frag_skip = 0;
+		explosionEffects = "vn_vfx_BigBombExplosion";
+		explosionSoundEffect = "DefaultExplosion";
+		craterEffects = "BombCrater";
+		FIR_AWS_Crater = 3;
+		soundHit1[] = {"\A3\Sounds_F\weapons\Explosion\expl_big_1",2.51189,1,2400};
+		soundHit2[] = {"\A3\Sounds_F\weapons\Explosion\expl_big_2",2.51189,1,2400};
+		soundHit3[] = {"\A3\Sounds_F\weapons\Explosion\expl_big_3",2.51189,1,2400};
+		soundHit4[] = {"\A3\Sounds_F\weapons\Explosion\expl_shell_1",2.51189,1,2400};
+		soundHit5[] = {"\A3\Sounds_F\weapons\Explosion\expl_shell_2",2.51189,1,2400};
+		soundsetexplosion[] = {"vn_1000lb_epl_soundset","vn_epl_shock_soundset","vn_big_explosion_tails_soundset","vn_debris_bomb2000_soundset"};
+		class camShakeExplode
+		{
+			distance = 25;
+			duration = 2;
+			frequency = 50;
+			power = 30;
+		};
+	};
 };

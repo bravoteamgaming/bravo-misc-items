@@ -63,6 +63,14 @@ class CfgMagazines
 		descriptionShort = "This is getting out of hand!";
 		ammo = "bravo_multiNade_ammo";
 	};
+	class bravo_chrismasNade : handGrenade
+	{
+		mass = 50;
+		displayName = "Grenade of Joyful Celebration";
+		displayNameShort = "Humbug";
+		descriptionShort = "Full of Chrismas cheer.";
+		ammo = "bravo_chrismasNade_ammo";
+	};
 	
 	class gm_1Rnd_40mm_heat_pg7v_rpg7;
 	class bravo_1rnd_40mm_heat_pg7v_jamsheed : gm_1Rnd_40mm_heat_pg7v_rpg7
