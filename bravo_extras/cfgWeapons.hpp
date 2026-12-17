@@ -411,4 +411,69 @@ class CfgWeapons
 	{
 		drySound[] = {"\bravo_extras\assets\clownhorn.ogg",3,1,500};
 	};
+	
+	class arifle_spar_01_base_f;
+	class arifle_xms_base_lxws : arifle_spar_01_base_f
+	{
+		class WeaponSlotsInfo;
+	};
+	class arifle_xms_lxws : arifle_xms_base_lxws
+	{
+		class WeaponSlotsInfo : WeaponSlotsInfo
+		{
+			class MuzzleSlot;
+		};
+		class Single;
+	};
+	class bravo_xms_blackletter : arifle_xms_lxws
+	{
+		baseWeapon = "bravo_xms_blackletter";
+		displayName = "Black Letter";
+		scope = 1;
+		magazines[] = {"bravo_10rnd_20mm_blackletter_he", "bravo_10rnd_20mm_blackletter_apds"};
+		magazineWell[] = {"bravo_20mm_blackletter"};
+		modes[] = {"Single"};
+		reloadTime = 1;
+		mass = 80;
+		class WeaponSlotsInfo : WeaponSlotsInfo
+		{
+			class MuzzleSlot : MuzzleSlot
+			{
+				class compatibleItems
+				{
+					muzzle_snds_12gauge_lxws = 1;
+				};
+			};
+		};
+		class LinkedItems
+		{
+			class LinkedItemsOptic
+			{
+				item = "tier1_elcan_156_c2_ard_docter_black";
+				slot = "CowsSlot";
+			};
+			class LinkedItemsMuzzle
+			{
+				item = "muzzle_snds_12gauge_lxws";
+				slot = "MuzzleSlot";
+			};
+			class LinkedItemsAcc
+			{
+				item = "rhs_acc_perst1ik_ris";
+				slot = "PointerSlot";
+			};
+		};
+		class Single : Single
+		{
+			reloadTime = 1;
+			class SilencedSound
+			{
+				soundSetShot[] = {"RHSUSF_m107_Closure_SoundSet","RHSUSF_m107_ShotSD_SoundSet","RHSUSF_rifle1_SD_Tail_SoundSet"};
+			};
+			class StandardSound
+			{
+				soundSetShot[] = {"RHSUSF_m107_Closure_SoundSet","RHSUSF_sniper1_crackling_SoundSet","RHSUSF_m107_Shot_SoundSet","RHSUSF_sniper1_Tail_SoundSet"};
+			};
+		};
+	};
 };

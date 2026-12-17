@@ -9,7 +9,17 @@ class CfgPatches
 		requiredAddons[] = { "gm_weapons_cannons_20mm_rh202", "A3_Weapons_F", "UK3CB_Factions_weapons"};
 		units[] = {
 			"bravo_module_gbp",
-			"bravo_weaponholder_multinade"
+			"bravo_weaponholder_multinade",
+			"bravo_riflecase_joe",
+			"bravo_riflecase_vlad",
+			"bravo_riflecase_dave",
+			"bravo_riflecase_zyneks",
+			"bravo_riflecase_zaphod",
+			"bravo_riflecase_connie",
+			"bravo_riflecase_jamsheed",
+			"bravo_riflecase_airsoft",
+			"bravo_riflecase_hs5020",
+			"bravo_riflecase_blackletter"
 		};
 		weapons[] = {
 			"bravo_hs50_20",
@@ -24,7 +34,8 @@ class CfgPatches
 			"bravo_ak74m_blackfire",
 			"bravo_t1_mcx115_fde_airsoft",
 			"bravo_t1_mcx115_fde_airsoft_grip",
-			"bravo_t1_mcx115_fde_airsoft_grip2"
+			"bravo_t1_mcx115_fde_airsoft_grip2",
+			"bravo_xms_blackletter"
 		};
 		skipWhenMissingDependencies = 1;
 	};

@@ -140,6 +140,22 @@ class CfgMagazines
 		descriptionShort = "Improved HEDP grenades for a legendary M4A1 M320.";
 		ammo = "bravo_ammo_40mm_hedp_dave";
 	};
+	
+	class 10rnd_556x45_AP_Stanag_red_RF;
+	class bravo_10rnd_20mm_blackletter_apds : 10rnd_556x45_AP_Stanag_red_RF
+	{
+		scope = 2;
+		displayName = "20 mm 10Rnd Black Letter APDS Magazine";
+		descriptionShort = "High-calibre armour-piercing ammunition for a legendary assault rifle.";
+		ammo = "gm_bullet_20x139mm_apds_t_dm63";
+		mass = 6;
+	};
+	class bravo_10rnd_20mm_blackletter_he : bravo_10rnd_20mm_blackletter_apds
+	{
+		displayName = "20 mm 10Rnd Black Letter HE Magazine";
+		descriptionShort = "High-calibre explosive ammunition for a legendary assault rifle.";
+		ammo = "gm_bullet_20x139mm_he_t_dm51";
+	};
 };
 class CfgMagazineWells
 {
@@ -170,5 +186,9 @@ class CfgMagazineWells
 	class bravo_stanag4179_airsoft
 	{
 		bravo_extras_mags[] = {"bravo_125rnd_stanag_airsoft_pmag", "bravo_125rnd_stanag_airsoft_stanag", "bravo_125rnd_stanag_airsoft_emag"};
+	};
+	class bravo_20mm_blackletter
+	{
+		bravo_extras_mags[] = {"bravo_10rnd_20mm_blackletter_apds", "bravo_10rnd_20mm_blackletter_he"};
 	};
 };
