@@ -278,8 +278,8 @@ class CfgAmmo
 		explosionSoundEffect = "";
 		explosive = 0;
 		soundSetExplosion[] = {"bravo_soundset_chrismasnade"};
-		submunitionConeType[] = {"random", 4};
-		submunitionConeAngle = 360;
+		submunitionConeType[] = {"random", 1};
+		submunitionConeAngle = 1;
 		deleteParentWhenTriggered = 0;
 		submunitionParentSpeedCoef = 0.5;
 		model = "\A3\Props_F_Orange\Humanitarian\Supplies\Orange_01_F.p3d";
