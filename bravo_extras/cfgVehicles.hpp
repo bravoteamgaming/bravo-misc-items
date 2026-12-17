@@ -80,12 +80,28 @@ class CfgVehicles
 		};
 	};
 	
-	class plp_ct_hardcaseblackrifleb;
-	class bravo_riflecase_zyneks : plp_ct_hardcaseblackrifleb
+	class ReammoBox_F;
+	class bravo_riflecase_base : ReammoBox_F
+	{
+		scope = 1;
+		scopeCurator = 1;
+		displayName = "Bravo Gun Case";
+		hiddenSelections[] = {"camo","camoB","camo1","camo2"};
+		hiddenSelectionsMaterials[] = {"\plp_containers\data\RoughPlastic.rvmat","\plp_containers\StcHardcases\plp_ct_Hardcases.rvmat","\plp_containers\data\foam.rvmat","\plp_containers\data\foamEggCrate.rvmat"};
+		hiddenSelectionsTextures[] = {"\plp_containers\data\RoughPlasticBlack_co.paa","\plp_containers\StcHardcases\plp_ct_HardcasesBlack_co.paa","\plp_containers\data\foamBlack.paa","\plp_containers\data\foamBlack.paa"};
+		icon = "iconCrate";
+		maximumLoad = 400;
+		model = "\plp_containers\plp_ct_HardCaseRifleB.p3d";
+		transportMaxBackpacks = 0;
+		transportMaxMagazines = 80;
+		transportMaxWeapons = 2;
+		editorCategory = "EdCat_Supplies";
+	};
+	class bravo_riflecase_zyneks : bravo_riflecase_base
 	{
 		displayName = "Bravo Gun Case (Legendary Mk 18)";
-		editorCategory = "EdCat_Supplies";
-		editorSubcategory = "";
+		scope = 2;
+		scopeCurator = 2;
 		class TransportMagazines
 		{
 			class _xx_bravo_500rnd_556x45_mk18_zyneks
@@ -103,11 +119,11 @@ class CfgVehicles
 			};
 		};
 	};
-	class bravo_riflecase_zaphod : plp_ct_hardcaseblackrifleb
+	class bravo_riflecase_zaphod : bravo_riflecase_base
 	{
 		displayName = "Bravo Gun Case (Legendary M249)";
-		editorCategory = "EdCat_Supplies";
-		editorSubcategory = "";
+		scope = 2;
+		scopeCurator = 2;
 		class TransportMagazines
 		{
 			class _xx_bravo_200rnd_556x45_m249_zaphod
@@ -125,11 +141,11 @@ class CfgVehicles
 			};
 		};
 	};
-	class bravo_riflecase_dave : plp_ct_hardcaseblackrifleb
+	class bravo_riflecase_dave : bravo_riflecase_base
 	{
 		displayName = "Bravo Gun Case (Legendary M4 M320)";
-		editorCategory = "EdCat_Supplies";
-		editorSubcategory = "";
+		scope = 2;
+		scopeCurator = 2;
 		class TransportMagazines
 		{
 			class _xx_bravo_1rnd_40mm_hedp_dave
@@ -152,11 +168,11 @@ class CfgVehicles
 			};
 		};
 	};
-	class bravo_riflecase_blackfire : plp_ct_hardcaseblackrifleb
+	class bravo_riflecase_blackfire : bravo_riflecase_base
 	{
 		displayName = "Bravo Gun Case (Legendary AK-74)";
-		editorCategory = "EdCat_Supplies";
-		editorSubcategory = "";
+		scope = 2;
+		scopeCurator = 2;
 		class TransportMagazines
 		{
 			class _xx_rhs_30rnd_545x39_7n6m_plum_ak
@@ -174,11 +190,11 @@ class CfgVehicles
 			};
 		};
 	};
-	class bravo_riflecase_onenan : plp_ct_hardcaseblackrifleb
+	class bravo_riflecase_onenan : bravo_riflecase_base
 	{
 		displayName = "Bravo Gun Case (Legendary L7A2)";
-		editorCategory = "EdCat_Supplies";
-		editorSubcategory = "";
+		scope = 2;
+		scopeCurator = 2;
 		class TransportMagazines
 		{
 			class _xx_uk3cb_baf_762_200rnd_t
@@ -196,11 +212,11 @@ class CfgVehicles
 			};
 		};
 	};
-	class bravo_riflecase_vlad : plp_ct_hardcaseblackrifleb
+	class bravo_riflecase_vlad : bravo_riflecase_base
 	{
 		displayName = "Bravo Gun Case (Legendary L1A1)";
-		editorCategory = "EdCat_Supplies";
-		editorSubcategory = "";
+		scope = 2;
+		scopeCurator = 2;
 		class TransportMagazines
 		{
 			class _xx_rhs_mag_20rnd_762x51_m80a1_fnfal
@@ -218,11 +234,11 @@ class CfgVehicles
 			};
 		};
 	};
-	class bravo_riflecase_connie : plp_ct_hardcaseblackrifleb
+	class bravo_riflecase_connie : bravo_riflecase_base
 	{
 		displayName = "Bravo Gun Case (Legendary L129A1)";
-		editorCategory = "EdCat_Supplies";
-		editorSubcategory = "";
+		scope = 2;
+		scopeCurator = 2;
 		class TransportMagazines
 		{
 			class _xx_bravo_20rnd_762x51_l129a1_connie
@@ -240,11 +256,11 @@ class CfgVehicles
 			};
 		};
 	};
-	class bravo_riflecase_jamsheed : plp_ct_hardcaseblackrifleb
+	class bravo_riflecase_jamsheed : bravo_riflecase_base
 	{
 		displayName = "Bravo Gun Case (Legendary RPG-7)";
-		editorCategory = "EdCat_Supplies";
-		editorSubcategory = "";
+		scope = 2;
+		scopeCurator = 2;
 		class TransportMagazines
 		{
 			class _xx_bravo_1rnd_40mm_heat_pg7v_jamsheed
@@ -262,11 +278,11 @@ class CfgVehicles
 			};
 		};
 	};
-	class bravo_riflecase_airsoft : plp_ct_hardcaseblackrifleb
+	class bravo_riflecase_airsoft : bravo_riflecase_base
 	{
 		displayName = "Bravo Gun Case (Airsoft MCX)";
-		editorCategory = "EdCat_Supplies";
-		editorSubcategory = "";
+		scope = 2;
+		scopeCurator = 2;
 		class TransportMagazines
 		{
 			class _xx_bravo_125rnd_stanag_airsoft_emag
@@ -289,11 +305,11 @@ class CfgVehicles
 			};
 		};
 	};
-	class bravo_riflecase_blackletter : plp_ct_hardcaseblackrifleb
+	class bravo_riflecase_blackletter : bravo_riflecase_base
 	{
 		displayName = "Bravo Gun Case (Black Letter)";
-		editorCategory = "EdCat_Supplies";
-		editorSubcategory = "";
+		scope = 2;
+		scopeCurator = 2;
 		class TransportMagazines
 		{
 			class _xx_bravo_10rnd_20mm_blackletter_he
@@ -316,11 +332,11 @@ class CfgVehicles
 			};
 		};
 	};
-	class bravo_riflecase_hs5020 : plp_ct_hardcaseblackrifleb
+	class bravo_riflecase_hs5020 : bravo_riflecase_base
 	{
 		displayName = "Bravo Gun Case (HS-50/20)";
-		editorCategory = "EdCat_Supplies";
-		editorSubcategory = "";
+		scope = 2;
+		scopeCurator = 2;
 		class TransportMagazines
 		{
 			class _xx_bravo_3rnd_hs50_20_he
