@@ -114,6 +114,12 @@ class CfgWeapons
 			{};
 		};
 	};
+	
+	class UK3CB_BAF_L7A2 : Rifle_Long_Base_F
+	{
+		magazineWell[] = {"CBA_762x51_LINKS"};
+	};
+	
 	class UK3CB_BAF_L119_Base;
 	class UK3CB_BAF_L119A1 : UK3CB_BAF_L119_Base
 	{

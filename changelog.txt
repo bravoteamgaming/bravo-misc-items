@@ -583,3 +583,6 @@
 - MUNITIONS: fixed an issue with the AAV-9 IRT coax
 - MUNITIONS: added AAV-9A1 Echelon Air Defense with datalink, airburst HE, IRT, limited drone radar, and gunnery radar
 - EXTRAS: added Grenade of Joyous Celebration
+
+2026-12-17
+- CBA RAILS RHS3CB: added CBA magwell to L7A2
