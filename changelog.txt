@@ -587,3 +587,6 @@
 2026-12-17
 - CBA RAILS RHS3CB: added CBA magwell to L7A2
 - EXTRAS: added placeable containers with weapons from this addon
+
+2026-12-18
+- CBA RAILS GM: adjusted mass of some GM magazines

@@ -964,6 +964,7 @@ PHONE
 
 CBA RAILS GM
 - Change GM weapons to make use of CBA attachment slots and magwells
+- Adjust mass of some GM magazines
 
 CBA RAILS RF
 - Change RF weapons to make use of CBA attachment slots and magwells
@@ -976,6 +977,7 @@ CBA RAILS RHS3CB
 
 CBA RAILS T1
 - Change Tier One weapons to make use of CBA attachment slots
+- Normalise magnification of T1 1x sights
 - Adjust flashlight properties
 
 CBA RAILS VANILLA
