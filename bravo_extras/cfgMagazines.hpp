@@ -149,12 +149,7 @@ class CfgMagazines
 		descriptionShort = "High-calibre armour-piercing ammunition for a legendary assault rifle.";
 		ammo = "gm_bullet_20x139mm_apds_t_dm63";
 		mass = 6;
-	};
-	class bravo_10rnd_20mm_blackletter_he : bravo_10rnd_20mm_blackletter_apds
-	{
-		displayName = "20 mm 10Rnd Black Letter HE Magazine";
-		descriptionShort = "High-calibre explosive ammunition for a legendary assault rifle.";
-		ammo = "gm_bullet_20x139mm_he_t_dm51";
+		initSpeed = 1100;
 	};
 };
 class CfgMagazineWells
@@ -189,6 +184,6 @@ class CfgMagazineWells
 	};
 	class bravo_20mm_blackletter
 	{
-		bravo_extras_mags[] = {"bravo_10rnd_20mm_blackletter_apds", "bravo_10rnd_20mm_blackletter_he"};
+		bravo_extras_mags[] = {"bravo_10rnd_20mm_blackletter_apds"};
 	};
 };

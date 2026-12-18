@@ -429,8 +429,9 @@ class CfgWeapons
 	{
 		baseWeapon = "bravo_xms_blackletter";
 		displayName = "Black Letter";
+		descriptionShort = "The worst news you'll hear all week.";
 		scope = 1;
-		magazines[] = {"bravo_10rnd_20mm_blackletter_he", "bravo_10rnd_20mm_blackletter_apds"};
+		magazines[] = {"bravo_10rnd_20mm_blackletter_apds"};
 		magazineWell[] = {"bravo_20mm_blackletter"};
 		modes[] = {"Single"};
 		reloadTime = 1;
