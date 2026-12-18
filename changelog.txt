@@ -590,3 +590,4 @@
 
 2026-12-18
 - CBA RAILS GM: adjusted mass of some GM magazines
+- MUNITIONS: reduced the volume of the FGM-202 lock tone
