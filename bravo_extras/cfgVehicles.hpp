@@ -312,15 +312,10 @@ class CfgVehicles
 		scopeCurator = 2;
 		class TransportMagazines
 		{
-			class _xx_bravo_10rnd_20mm_blackletter_he
-			{
-				magazine = "bravo_10rnd_20mm_blackletter_he";
-				count = 8;
-			};
 			class _xx_bravo_10rnd_20mm_blackletter_apds
 			{
 				magazine = "bravo_10rnd_20mm_blackletter_apds";
-				count = 2;
+				count = 6;
 			};
 		};
 		class TransportWeapons
