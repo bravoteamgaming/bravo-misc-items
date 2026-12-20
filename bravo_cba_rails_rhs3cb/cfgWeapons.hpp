@@ -42,6 +42,10 @@ class CfgMagazineWells
 	{
 		bravo_cba_rails_rhs3cb_mags[] = {"UK3CB_9x30Rnd","UK3CB_MP5_30Rnd_Magazine","UK3CB_MP5_30Rnd_Magazine_R","UK3CB_MP5_30Rnd_Magazine_RT","UK3CB_MP5_30Rnd_Magazine_Y","UK3CB_MP5_30Rnd_Magazine_YT","UK3CB_MP5_30Rnd_Magazine_G","UK3CB_MP5_30Rnd_Magazine_GT","UK3CB_MP5_30Rnd_Magazine_W","UK3CB_MP5_30Rnd_Magazine_WT","UK3CB_MP5_30Rnd_9x19_Magazine","UK3CB_MP5_30Rnd_9x19_Magazine_R","UK3CB_MP5_30Rnd_9x19_Magazine_RT","UK3CB_MP5_30Rnd_9x19_Magazine_Y","UK3CB_MP5_30Rnd_9x19_Magazine_YT","UK3CB_MP5_30Rnd_9x19_Magazine_G","UK3CB_MP5_30Rnd_9x19_Magazine_GT","UK3CB_MP5_30Rnd_9x19_Magazine_W","UK3CB_MP5_30Rnd_9x19_Magazine_WT"};
 	};
+	class CBA_762x54R_LINKS
+	{
+		bravo_cba_rails_rhs3cb_mags[] = {"rhs_100Rnd_762x54mmR","rhs_100Rnd_762x54mmR_green","rhs_100Rnd_762x54mmR_7N13","rhs_100Rnd_762x54mmR_7N26","rhs_100Rnd_762x54mmR_7BZ3"};
+	};
 };
 
 class asdg_OpticRail1913_short;

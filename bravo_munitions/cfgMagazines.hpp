@@ -333,6 +333,12 @@ class CfgMagazines
 		initSpeed = 850;
 	};
 	
+	class rhs_30rnd_545x39_7n6_ak;
+	class rhs_100rnd_762x54mmr : rhs_30rnd_545x39_7n6_ak
+	{
+		modelSpecial = "\gm\gm_weapons\gm_machineguns\gm_pk\gm_100rnd_762x54mm_pk_modelspecial";
+	};
+	
 	class VehicleMagazine;
 	class PylonTargetingPod_Base : VehicleMagazine
 	{

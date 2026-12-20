@@ -599,3 +599,5 @@
 - CBA RAILS GM: MG3 belts added to CBA magwell
 - CBA RAILS GM: adjusted mass of PzF3 rockets and improved HE capabilities of DM32
 - ITEMS: version > 2.13
+- MUNITIONS: RHS PKM belts now use GM proxy model
+- CBA RAILS RHS3CB: RHS PKM belts added to CBA 7.62x54 magwell
