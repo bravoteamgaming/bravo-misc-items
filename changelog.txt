@@ -598,3 +598,4 @@
 - SPEGUNS: MG 34F2 and Ksp M/42B 7.62 belts added to CBA magwell
 - CBA RAILS GM: MG3 belts added to CBA magwell
 - CBA RAILS GM: adjusted mass of PzF3 rockets and improved HE capabilities of DM32
+- ITEMS: version > 2.13
