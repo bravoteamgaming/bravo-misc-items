@@ -47,6 +47,6 @@ class cfgMagazineWells
 {
 	class CBA_762x51_LINKS
 	{
-		class bravo_cba_rails_gm_mags[] = { "gm_120Rnd_762x51mm_b_t_DM21_mg3_grn","gm_120Rnd_762x51mm_b_t_DM21A1_mg3_grn","gm_120Rnd_762x51mm_b_t_DM21A2_mg3_grn" };
+		bravo_cba_rails_gm_mags[] = { "gm_120Rnd_762x51mm_b_t_DM21_mg3_grn","gm_120Rnd_762x51mm_b_t_DM21A1_mg3_grn","gm_120Rnd_762x51mm_b_t_DM21A2_mg3_grn" };
 	};
 };
