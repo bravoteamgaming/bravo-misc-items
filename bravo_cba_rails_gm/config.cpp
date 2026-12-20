@@ -16,3 +16,5 @@ class CfgPatches
 #include "cfgWeapons.hpp"
 
 #include "cfgMagazines.hpp"
+
+#include "cfgAmmo.hpp"

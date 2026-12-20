@@ -41,6 +41,20 @@ class cfgMagazines
 	{
 		mass = 58;
 	};
+	
+	class gm_1rnd_60mm_pzf3_base;
+	class gm_1rnd_60mm_heat_dm22_pzf3 : gm_1rnd_60mm_pzf3_base
+	{
+		mass = 94.8;
+	};
+	class gm_1rnd_60mm_heat_dm12_pzf3 : gm_1rnd_60mm_pzf3_base
+	{
+		mass = 86;
+	};
+	class gm_1rnd_60mm_heat_dm32_pzf3 : gm_1rnd_60mm_pzf3_base
+	{
+		mass = 94.8;
+	};
 };
 
 class cfgMagazineWells
