@@ -157,4 +157,8 @@ class CfgMagazineWells
 	{
 		bravo_speguns_mags[] = { "bravo_5rnd_65x55mm_m1941_clip", "bravo_5rnd_65x55mm_pprj_clip", "bravo_5rnd_65x55mm_m1941_red_clip" };
 	};
+	class CBA_762x51_LINKS
+	{
+		bravo_speguns_mags[] = { "bravo_50rnd_762x51mm_m1919", "bravo_50rnd_762x51mm_m1919_red", "bravo_100rnd_762x51mm_m1919", "bravo_100rnd_762x51mm_m1919_red", "bravo_50rnd_762x51mm_mg34", "bravo_50rnd_762x51mm_mg34_red" };
+	};
 };

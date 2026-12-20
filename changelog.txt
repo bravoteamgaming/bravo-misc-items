@@ -595,3 +595,5 @@
 2026-12-20
 - CBA RAILS RHS3CB: RHS M240 belts added to CBA 7.62x51 belt magwell
 - CBA RAILS T1: Generic 7.62 belts now use Tier 1 belt proxy model
+- SPEGUNS: MG 34F2 and Ksp M/42B 7.62 belts added to CBA magwell
+- CBA RAILS GM: MG3 belts added to CBA magwell
