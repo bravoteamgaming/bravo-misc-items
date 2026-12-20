@@ -14,3 +14,5 @@ class CfgPatches
 };
 
 #include "cfgWeapons\cfgWeapons.hpp"
+
+#include "cfgMagazines.hpp"

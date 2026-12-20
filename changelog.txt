@@ -591,3 +591,7 @@
 2026-12-18
 - CBA RAILS GM: adjusted mass of some GM magazines
 - MUNITIONS: reduced the volume of the FGM-202 lock tone
+
+2026-12-20
+- CBA RAILS RHS3CB: RHS M240 belts added to CBA 7.62x51 belt magwell
+- CBA RAILS T1: Generic 7.62 belts now use Tier 1 belt proxy model
