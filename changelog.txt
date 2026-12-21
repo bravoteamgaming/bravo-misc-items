@@ -601,3 +601,6 @@
 - ITEMS: version > 2.13
 - MUNITIONS: RHS PKM belts now use GM proxy model
 - CBA RAILS RHS3CB: RHS PKM belts added to CBA 7.62x54 magwell
+
+2026-12-21
+- SPESYSTEMS: added ammo display to GM and SOGPF vehicles
