@@ -23,7 +23,8 @@ class CfgPatches
 			"Weapons_1_F_lxWS",
 			"WW2_SPE_Core_a_HipFire_a",
 			"loadorder_f_vietnam",
-			"weapons_f_vietnam_07"
+			"weapons_f_vietnam_07",
+			"gm_core_vehicles"
 		};
 		units[] = {};
 		weapons[] = {};

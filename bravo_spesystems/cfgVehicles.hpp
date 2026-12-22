@@ -36,143 +36,146 @@ class vn_VehicleSystemsDisplayManagerRight : DefaultVehicleSystemsDisplayManager
 	};
 };
 
-class Car;
-class Car_F : Car
+class CfgVehicles
 {
-	class NewTurret;
-};
-class gm_wheeled_base : Car_F
-{
-	class CommanderTurret_base : NewTurret
+	class Car;
+	class Car_F : Car
 	{
-		class Components
+		class NewTurret;
+	};
+	class gm_wheeled_base : Car_F
+	{
+		class CommanderTurret_base : NewTurret
 		{
-			class VehicleSystemsDisplayManagerComponentRight
+			class Components
 			{
-				class Components
+				class VehicleSystemsDisplayManagerComponentRight
 				{
-					class AmmoDisplay
+					class Components
 					{
-						componentType = "CustomDisplayComponent";
-						resource = "SPE_RscVehicleAmmoStatus";
+						class AmmoDisplay
+						{
+							componentType = "CustomDisplayComponent";
+							resource = "SPE_RscVehicleAmmoStatus";
+						};
+						class CrewDisplay
+						{
+							componentType = "CrewDisplayComponent";
+						};
 					};
-					class CrewDisplay
+				};
+			};
+		};
+		class MortarTurret_base : NewTurret
+		{
+			class Components
+			{
+				class VehicleSystemsDisplayManagerComponentRight
+				{
+					class Components
 					{
-						componentType = "CrewDisplayComponent";
+						class AmmoDisplay
+						{
+							componentType = "CustomDisplayComponent";
+							resource = "SPE_RscVehicleAmmoStatus";
+						};
+						class CrewDisplay
+						{
+							componentType = "CrewDisplayComponent";
+						};
+					};
+				};
+			};
+		};
+		class LoaderTurret_base : CommanderTurret_base
+		{
+			class Components
+			{
+				class VehicleSystemsDisplayManagerComponentRight
+				{
+					class Components
+					{
+						class AmmoDisplay
+						{
+							componentType = "CustomDisplayComponent";
+							resource = "SPE_RscVehicleAmmoStatus";
+						};
+						class CrewDisplay
+						{
+							componentType = "CrewDisplayComponent";
+						};
 					};
 				};
 			};
 		};
 	};
-	class MortarTurret_base : NewTurret
-	{
-		class Components
-		{
-			class VehicleSystemsDisplayManagerComponentRight
-			{
-				class Components
-				{
-					class AmmoDisplay
-					{
-						componentType = "CustomDisplayComponent";
-						resource = "SPE_RscVehicleAmmoStatus";
-					};
-					class CrewDisplay
-					{
-						componentType = "CrewDisplayComponent";
-					};
-				};
-			};
-		};
-	};
-	class LoaderTurret_base : CommanderTurret_base
-	{
-		class Components
-		{
-			class VehicleSystemsDisplayManagerComponentRight
-			{
-				class Components
-				{
-					class AmmoDisplay
-					{
-						componentType = "CustomDisplayComponent";
-						resource = "SPE_RscVehicleAmmoStatus";
-					};
-					class CrewDisplay
-					{
-						componentType = "CrewDisplayComponent";
-					};
-				};
-			};
-		};
-	};
-};
 
-class Tank;
-class Tank_F : Tank
-{
-	class NewTurret;
-};
-class gm_tracked_base : Tank_F
-{
-	class CommanderTurret_base : NewTurret
+	class Tank;
+	class Tank_F : Tank
 	{
-		class Components
+		class NewTurret;
+	};
+	class gm_tracked_base : Tank_F
+	{
+		class CommanderTurret_base : NewTurret
 		{
-			class VehicleSystemsDisplayManagerComponentRight
+			class Components
 			{
-				class Components
+				class VehicleSystemsDisplayManagerComponentRight
 				{
-					class AmmoDisplay
+					class Components
 					{
-						componentType = "CustomDisplayComponent";
-						resource = "SPE_RscVehicleAmmoStatus";
-					};
-					class CrewDisplay
-					{
-						componentType = "CrewDisplayComponent";
+						class AmmoDisplay
+						{
+							componentType = "CustomDisplayComponent";
+							resource = "SPE_RscVehicleAmmoStatus";
+						};
+						class CrewDisplay
+						{
+							componentType = "CrewDisplayComponent";
+						};
 					};
 				};
 			};
 		};
-	};
-	class MortarTurret_base : NewTurret
-	{
-		class Components
+		class MortarTurret_base : NewTurret
 		{
-			class VehicleSystemsDisplayManagerComponentRight
+			class Components
 			{
-				class Components
+				class VehicleSystemsDisplayManagerComponentRight
 				{
-					class AmmoDisplay
+					class Components
 					{
-						componentType = "CustomDisplayComponent";
-						resource = "SPE_RscVehicleAmmoStatus";
-					};
-					class CrewDisplay
-					{
-						componentType = "CrewDisplayComponent";
+						class AmmoDisplay
+						{
+							componentType = "CustomDisplayComponent";
+							resource = "SPE_RscVehicleAmmoStatus";
+						};
+						class CrewDisplay
+						{
+							componentType = "CrewDisplayComponent";
+						};
 					};
 				};
 			};
 		};
-	};
-	class LoaderTurret_base : CommanderTurret_base
-	{
-		class Components
+		class LoaderTurret_base : CommanderTurret_base
 		{
-			class VehicleSystemsDisplayManagerComponentRight
+			class Components
 			{
-				class Components
+				class VehicleSystemsDisplayManagerComponentRight
 				{
-					class AmmoDisplay
+					class Components
 					{
-						componentType = "CustomDisplayComponent";
-						resource = "SPE_RscVehicleAmmoStatus";
-					};
-					class CrewDisplay
-					{
-						componentType = "CrewDisplayComponent";
+						class AmmoDisplay
+						{
+							componentType = "CustomDisplayComponent";
+							resource = "SPE_RscVehicleAmmoStatus";
+						};
+						class CrewDisplay
+						{
+							componentType = "CrewDisplayComponent";
+						};
 					};
 				};
 			};
