@@ -36,6 +36,9 @@ class vn_VehicleSystemsDisplayManagerRight : DefaultVehicleSystemsDisplayManager
 	};
 };
 
+class VehicleSystemsTemplateRightCommander;
+class VehicleSystemsTemplateRightGunner;
+
 class CfgVehicles
 {
 	class Car;
@@ -49,7 +52,7 @@ class CfgVehicles
 		{
 			class Components
 			{
-				class VehicleSystemsDisplayManagerComponentRight
+				class VehicleSystemsDisplayManagerComponentRight : VehicleSystemsTemplateRightCommander
 				{
 					class Components
 					{
@@ -70,7 +73,7 @@ class CfgVehicles
 		{
 			class Components
 			{
-				class VehicleSystemsDisplayManagerComponentRight
+				class VehicleSystemsDisplayManagerComponentRight : VehicleSystemsTemplateRightGunner
 				{
 					class Components
 					{
@@ -91,7 +94,28 @@ class CfgVehicles
 		{
 			class Components
 			{
-				class VehicleSystemsDisplayManagerComponentRight
+				class VehicleSystemsDisplayManagerComponentRight : VehicleSystemsTemplateRightGunner
+				{
+					class Components
+					{
+						class AmmoDisplay
+						{
+							componentType = "CustomDisplayComponent";
+							resource = "SPE_RscVehicleAmmoStatus";
+						};
+						class CrewDisplay
+						{
+							componentType = "CrewDisplayComponent";
+						};
+					};
+				};
+			};
+		};
+		class MachineGunTurret_base : CommanderTurret_base
+		{
+			class Components
+			{
+				class VehicleSystemsDisplayManagerComponentRight : VehicleSystemsTemplateRightGunner
 				{
 					class Components
 					{
@@ -164,6 +188,27 @@ class CfgVehicles
 			class Components
 			{
 				class VehicleSystemsDisplayManagerComponentRight
+				{
+					class Components
+					{
+						class AmmoDisplay
+						{
+							componentType = "CustomDisplayComponent";
+							resource = "SPE_RscVehicleAmmoStatus";
+						};
+						class CrewDisplay
+						{
+							componentType = "CrewDisplayComponent";
+						};
+					};
+				};
+			};
+		};
+		class MachineGunTurret_base : CommanderTurret_base
+		{
+			class Components
+			{
+				class VehicleSystemsDisplayManagerComponentRight : VehicleSystemsTemplateRightGunner
 				{
 					class Components
 					{
