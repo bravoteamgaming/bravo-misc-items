@@ -145,7 +145,7 @@ class CfgVehicles
 		{
 			class Components
 			{
-				class VehicleSystemsDisplayManagerComponentRight
+				class VehicleSystemsDisplayManagerComponentRight : VehicleSystemsTemplateRightCommander
 				{
 					class Components
 					{
@@ -166,7 +166,7 @@ class CfgVehicles
 		{
 			class Components
 			{
-				class VehicleSystemsDisplayManagerComponentRight
+				class VehicleSystemsDisplayManagerComponentRight : VehicleSystemsTemplateRightGunner
 				{
 					class Components
 					{
@@ -187,7 +187,7 @@ class CfgVehicles
 		{
 			class Components
 			{
-				class VehicleSystemsDisplayManagerComponentRight
+				class VehicleSystemsDisplayManagerComponentRight : VehicleSystemsTemplateRightGunner
 				{
 					class Components
 					{
