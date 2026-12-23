@@ -608,3 +608,4 @@
 2026-12-23
 - SPEGUNS: added Kar 98k (12ga. conversion)
 - ITEMS: version > 2.14
+- EXTRAS: added MBT LAW and weapon case

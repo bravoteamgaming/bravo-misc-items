@@ -51,6 +51,7 @@ EXTRAS
 - Add Grenade of More Grenades
 - Add 25% chance for each unit to have a randomised preexisting condition
 - Add Grenade of Joyous Celebration
+- Add several unusual weapons
 
 BFT
 - Add Force Tracker monitor system (displays Force Tracker markers if player has a GPS or is in a vehicle)
@@ -62,6 +63,7 @@ SPEGUNS
 - Add Ksp m/42B (early) (6.5x55mm Swedish) and mags
 - Add Ksp m/42B (late) (7.62x51mm NATO) and mags
 - Add Gv m/1941 and mags
+- Add Kar 98k (12ga. conversion)
 
 ZAMAK DAKAR
 - Add KamAZ Dakar Flyer Special

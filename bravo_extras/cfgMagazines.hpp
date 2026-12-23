@@ -151,6 +151,16 @@ class CfgMagazines
 		mass = 6;
 		initSpeed = 1100;
 	};
+	
+	class NLAW_F;
+	class bravo_1rnd_missile_mbt_law : NLAW_F
+	{
+		scope = 1;
+		ammo = "bravo_missile_mbt_law";
+		displayName = "MBT LAW";
+		displayNameShort = "MBT";
+		descriptionShort = "Type: MBT LAW<br />Rounds: 1<br/>Used in: MBT LAW";
+	};
 };
 class CfgMagazineWells
 {

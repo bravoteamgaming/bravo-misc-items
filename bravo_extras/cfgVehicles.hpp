@@ -85,7 +85,7 @@ class CfgVehicles
 	{
 		scope = 1;
 		scopeCurator = 1;
-		displayName = "Bravo Gun Case";
+		displayName = "Bravo Weapon Case";
 		hiddenSelections[] = {"camo","camoB","camo1","camo2"};
 		hiddenSelectionsMaterials[] = {"\plp_containers\data\RoughPlastic.rvmat","\plp_containers\StcHardcases\plp_ct_Hardcases.rvmat","\plp_containers\data\foam.rvmat","\plp_containers\data\foamEggCrate.rvmat"};
 		hiddenSelectionsTextures[] = {"\plp_containers\data\RoughPlasticBlack_co.paa","\plp_containers\StcHardcases\plp_ct_HardcasesBlack_co.paa","\plp_containers\data\foamBlack.paa","\plp_containers\data\foamBlack.paa"};
@@ -99,7 +99,7 @@ class CfgVehicles
 	};
 	class bravo_riflecase_zyneks : bravo_riflecase_base
 	{
-		displayName = "Bravo Gun Case (Legendary Mk 18)";
+		displayName = "Bravo Weapon Case (Legendary Mk 18)";
 		scope = 2;
 		scopeCurator = 2;
 		class TransportMagazines
@@ -121,7 +121,7 @@ class CfgVehicles
 	};
 	class bravo_riflecase_zaphod : bravo_riflecase_base
 	{
-		displayName = "Bravo Gun Case (Legendary M249)";
+		displayName = "Bravo Weapon Case (Legendary M249)";
 		scope = 2;
 		scopeCurator = 2;
 		class TransportMagazines
@@ -143,7 +143,7 @@ class CfgVehicles
 	};
 	class bravo_riflecase_dave : bravo_riflecase_base
 	{
-		displayName = "Bravo Gun Case (Legendary M4 M320)";
+		displayName = "Bravo Weapon Case (Legendary M4 M320)";
 		scope = 2;
 		scopeCurator = 2;
 		class TransportMagazines
@@ -170,7 +170,7 @@ class CfgVehicles
 	};
 	class bravo_riflecase_blackfire : bravo_riflecase_base
 	{
-		displayName = "Bravo Gun Case (Legendary AK-74)";
+		displayName = "Bravo Weapon Case (Legendary AK-74)";
 		scope = 2;
 		scopeCurator = 2;
 		class TransportMagazines
@@ -192,7 +192,7 @@ class CfgVehicles
 	};
 	class bravo_riflecase_onenan : bravo_riflecase_base
 	{
-		displayName = "Bravo Gun Case (Legendary L7A2)";
+		displayName = "Bravo Weapon Case (Legendary L7A2)";
 		scope = 2;
 		scopeCurator = 2;
 		class TransportMagazines
@@ -214,7 +214,7 @@ class CfgVehicles
 	};
 	class bravo_riflecase_vlad : bravo_riflecase_base
 	{
-		displayName = "Bravo Gun Case (Legendary L1A1)";
+		displayName = "Bravo Weapon Case (Legendary L1A1)";
 		scope = 2;
 		scopeCurator = 2;
 		class TransportMagazines
@@ -236,7 +236,7 @@ class CfgVehicles
 	};
 	class bravo_riflecase_connie : bravo_riflecase_base
 	{
-		displayName = "Bravo Gun Case (Legendary L129A1)";
+		displayName = "Bravo Weapon Case (Legendary L129A1)";
 		scope = 2;
 		scopeCurator = 2;
 		class TransportMagazines
@@ -258,7 +258,7 @@ class CfgVehicles
 	};
 	class bravo_riflecase_jamsheed : bravo_riflecase_base
 	{
-		displayName = "Bravo Gun Case (Legendary RPG-7)";
+		displayName = "Bravo Weapon Case (Legendary RPG-7)";
 		scope = 2;
 		scopeCurator = 2;
 		class TransportMagazines
@@ -280,7 +280,7 @@ class CfgVehicles
 	};
 	class bravo_riflecase_airsoft : bravo_riflecase_base
 	{
-		displayName = "Bravo Gun Case (Airsoft MCX)";
+		displayName = "Bravo Weapon Case (Airsoft MCX)";
 		scope = 2;
 		scopeCurator = 2;
 		class TransportMagazines
@@ -307,7 +307,7 @@ class CfgVehicles
 	};
 	class bravo_riflecase_blackletter : bravo_riflecase_base
 	{
-		displayName = "Bravo Gun Case (Black Letter)";
+		displayName = "Bravo Weapon Case (Black Letter)";
 		scope = 2;
 		scopeCurator = 2;
 		class TransportMagazines
@@ -329,7 +329,7 @@ class CfgVehicles
 	};
 	class bravo_riflecase_hs5020 : bravo_riflecase_base
 	{
-		displayName = "Bravo Gun Case (HS-50/20)";
+		displayName = "Bravo Weapon Case (HS-50/20)";
 		scope = 2;
 		scopeCurator = 2;
 		class TransportMagazines
@@ -350,6 +350,22 @@ class CfgVehicles
 			class _xx_bravo_hs50_20
 			{
 				weapon = "bravo_hs50_20";
+				count = 1;
+			};
+		};
+	};
+	class bravo_riflecase_mbtlaw : bravo_riflecase_base
+	{
+		displayName = "Bravo Weapon Case (MBT LAW)";
+		scope = 2;
+		scopeCurator = 2;
+		class TransportMagazines
+		{};
+		class TransportWeapons
+		{
+			class _xx_bravo_mbt_law_loaded
+			{
+				weapon = "bravo_mbt_law_loaded";
 				count = 1;
 			};
 		};

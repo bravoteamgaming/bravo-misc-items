@@ -19,7 +19,8 @@ class CfgPatches
 			"bravo_riflecase_jamsheed",
 			"bravo_riflecase_airsoft",
 			"bravo_riflecase_hs5020",
-			"bravo_riflecase_blackletter"
+			"bravo_riflecase_blackletter",
+			"bravo_riflecase_mbt_law"
 		};
 		weapons[] = {
 			"bravo_hs50_20",
@@ -35,7 +36,10 @@ class CfgPatches
 			"bravo_t1_mcx115_fde_airsoft",
 			"bravo_t1_mcx115_fde_airsoft_grip",
 			"bravo_t1_mcx115_fde_airsoft_grip2",
-			"bravo_xms_blackletter"
+			"bravo_xms_blackletter",
+			"bravo_mbt_law",
+			"bravo_mbt_law_loaded",
+			"bravo_mbt_law_used"
 		};
 		skipWhenMissingDependencies = 1;
 	};

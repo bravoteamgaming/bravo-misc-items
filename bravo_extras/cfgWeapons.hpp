@@ -276,7 +276,6 @@ class CfgWeapons
 		};
 	};
 	
-	class Rifle_Long_Base_F;
 	class UK3CB_BAF_L7A2 : Rifle_Long_Base_F
 	{
 		class WeaponSlotsInfo;
@@ -477,4 +476,43 @@ class CfgWeapons
 			};
 		};
 	};
+	
+	class launch_NLAW_F;
+	class bravo_mbt_law_loaded : launch_NLAW_F
+	{
+		baseWeapon = "bravo_mbt_law";
+		displayName = "MBT LAW";
+		scope = 1;
+		scopeArsenal = 1;
+		descriptionShort = "MBT Light Anti-Tank Weapon";
+		class WeaponSlotsInfo;
+		class EventHandlers;
+	};
+	class bravo_mbt_law_used : bravo_mbt_law_loaded
+	{
+		baseWeapon = "bravo_mbt_law_fired";
+		displayName = "MBT LAW (used)";
+		class WeaponSlotsInfo : WeaponSlotsInfo
+		{
+			mass = 195;
+		};
+	};
+	class bravo_mbt_law : bravo_mbt_law_used
+	{
+		baseWeapon = "bravo_mbt_law";
+		magazines[]= {"bravo_1rnd_missile_mbt_law"};
+		displayName = "MBT LAW";
+		class EventHandlers : EventHandlers
+		{
+			class bravo_extras_eh
+			{
+				fired = "_this call cba_fnc_fireddisposable";
+			};
+		};
+	};
+};
+
+class CBA_DisposableLaunchers
+{
+	bravo_mbt_law[] = {"bravo_mbt_law_loaded", "bravo_mbt_law_used"};
 };

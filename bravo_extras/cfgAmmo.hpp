@@ -339,4 +339,21 @@ class CfgAmmo
 			power = 30;
 		};
 	};
+	
+	class M_NLAW_AT_F;
+	class ACE_NLAW : M_NLAW_AT_F
+	{
+		class EventHandlers;
+	};
+	class bravo_missile_mbt_law : ACE_NLAW
+	{
+		model = "\QAV_challenger\QAV_challenger.p3d";
+		class EventHandlers : EventHandlers
+		{
+			class bravo_extras_eh
+			{
+				init = "_this call bravo_fnc_mbtlawinit";
+			};
+		};
+	};
 };

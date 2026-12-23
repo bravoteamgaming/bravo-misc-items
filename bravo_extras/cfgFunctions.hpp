@@ -24,6 +24,7 @@ class CfgFunctions
 			class addPreexisting{};
 			class diagnosePreexisting{};
 			class chrismasNadeInit{};
+			class mbtLawInit{};
 		};
 	};
 };
