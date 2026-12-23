@@ -5,9 +5,9 @@ class CfgPatches
 		name = "Bravo Team Misc Items";
 		author = "Jason Olsen";
 		url = "https://github.com/bravoteamgaming/bravo-misc-items";
-		version = 2.13;
-		versionStr = "2.13";
-		versionAr[] = {2,13};
+		version = 2.14;
+		versionStr = "2.14";
+		versionAr[] = {2,14};
 		requiredVersion = 2.00;
 		units[] = {
 			"BVT_Flag_Orange",
