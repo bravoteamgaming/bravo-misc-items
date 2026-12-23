@@ -133,6 +133,25 @@ class CfgMagazines
 		ammo = "bravo_bullet_65x55_pprj";
 		initSpeed = 950;
 	};
+	
+	class SPE_5rnd_12x70_no4_buck;
+	class SPE_5rnd_12x70_pellets;
+	class SPE_5rnd_12x70_slug;
+	class bravo_1rnd_12x70_no4_buck : spe_5rnd_12x70_no4_buck
+	{
+		count = 1;
+		mass = 1;
+	};
+	class bravo_1rnd_12x70_pellets : spe_5rnd_12x70_pellets
+	{
+		count = 1;
+		mass = 1;
+	};
+	class bravo_1rnd_12x70_slug : spe_5rnd_12x70_slug
+	{
+		count = 1;
+		mass = 1;
+	};
 };
 
 class CfgMagazineWells
@@ -160,5 +179,9 @@ class CfgMagazineWells
 	class CBA_762x51_LINKS
 	{
 		bravo_speguns_mags[] = { "bravo_50rnd_762x51mm_m1919", "bravo_50rnd_762x51mm_m1919_red", "bravo_100rnd_762x51mm_m1919", "bravo_100rnd_762x51mm_m1919_red", "bravo_50rnd_762x51mm_mg34", "bravo_50rnd_762x51mm_mg34_red" };
+	};
+	class CBA_12GA_1rnd
+	{
+		bravo_speguns_mags[] = { "bravo_1rnd_12x70_slug", "bravo_1rnd_12x70_pellets", "bravo_1rnd_12x70_no4_buck"};
 	};
 };

@@ -47,4 +47,29 @@ class CfgWeapons
 		magazines[] = {"bravo_5rnd_65x55mm_m1941_clip"};
 		magazineWell[] = {"bravo_5rnd_65x55_clip"};
 	};
+	
+	class SPE_RIFLE;
+	class SPE_K98 : SPE_RIFLE
+	{
+		class EventHandlers;
+		class WeaponSlotsInfo;
+	};
+	class bravo_k98k_12ga : SPE_K98
+	{
+		baseWeapon = "bravo_k98k_12ga";
+		displayName = "Kar 98k (12ga. conversion)";
+		descriptionShort = "Single-shot shotgun<br />Caliber: 12ga.";
+		maxZeroing = 500;
+		magazines[] = {"SPE_5rnd_12x70_no4_buck"};
+		magazineWell[] = {"cba_12g_1rnd"};
+		reloadAction = "SPE_GestureReload_Common_sniper";
+		class EventHandlers : EventHandlers
+		{
+			class SPE_Alt_Reloads{};
+		};
+		class WeaponSlotsInfo : WeaponSlotsInfo
+		{
+			class MuzzleSlot{};
+		};
+	};
 };
