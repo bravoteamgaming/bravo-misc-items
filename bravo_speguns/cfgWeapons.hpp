@@ -60,13 +60,17 @@ class CfgWeapons
 		displayName = "Kar 98k (12ga. conversion)";
 		descriptionShort = "Single-shot shotgun<br />Caliber: 12ga.";
 		maxZeroing = 500;
-		magazines[] = {"SPE_5rnd_12x70_no4_buck"};
+		magazines[] = {"bravo_1rnd_12x70_no4_buck"};
 		magazineWell[] = {"cba_12g_1rnd"};
 		reloadAction = "SPE_GestureReload_Common_sniper";
-		class EventHandlers : EventHandlers
-		{
-			class SPE_Alt_Reloads{};
-		};
+		SPE_GestureReload_Common_Sniper_ClosingBolt[] = {"SPE_k98_bolt_close"};
+		SPE_GestureReload_Common_Sniper_OpeningBolt[] = {"SPE_k98_bolt_open"};
+		SPE_GestureReload_Common_Sniper_SingleBulletLoop[] = {"SPE_genericBoltAction_altReload_loop"};
+		SPE_Incremental_Reload_Animation[] = {"SPE_GestureReload_Common_Sniper_OpeningBolt","SPE_GestureReload_Common_Sniper_SingleBulletLoop","SPE_GestureReload_Common_Sniper_ClosingBolt"};
+		SPE_Incremental_Reload_Delay[] = {2.3,0.4,1.16};
+		SPE_reloadMagazineSound = "SPE_k98_reload_altReload";
+		SPE_Incremental_Reload = 1;
+		class SPE_Alt_Reloads{};
 		class WeaponSlotsInfo : WeaponSlotsInfo
 		{
 			class MuzzleSlot{};

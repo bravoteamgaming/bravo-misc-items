@@ -139,16 +139,22 @@ class CfgMagazines
 	class SPE_5rnd_12x70_slug;
 	class bravo_1rnd_12x70_no4_buck : spe_5rnd_12x70_no4_buck
 	{
+		displayName = "12x70 1Rnd #4 Buckshot";
+		modelSpecialIsProxy = 0;
 		count = 1;
 		mass = 1;
 	};
 	class bravo_1rnd_12x70_pellets : spe_5rnd_12x70_pellets
 	{
+		displayName = "12x70 1Rnd 00 Buckshot";
+		modelSpecialIsProxy = 0;
 		count = 1;
 		mass = 1;
 	};
 	class bravo_1rnd_12x70_slug : spe_5rnd_12x70_slug
 	{
+		displayName = "12x70 1Rnd Slug";
+		modelSpecialIsProxy = 0;
 		count = 1;
 		mass = 1;
 	};
@@ -180,7 +186,7 @@ class CfgMagazineWells
 	{
 		bravo_speguns_mags[] = { "bravo_50rnd_762x51mm_m1919", "bravo_50rnd_762x51mm_m1919_red", "bravo_100rnd_762x51mm_m1919", "bravo_100rnd_762x51mm_m1919_red", "bravo_50rnd_762x51mm_mg34", "bravo_50rnd_762x51mm_mg34_red" };
 	};
-	class CBA_12GA_1rnd
+	class CBA_12G_1rnd
 	{
 		bravo_speguns_mags[] = { "bravo_1rnd_12x70_slug", "bravo_1rnd_12x70_pellets", "bravo_1rnd_12x70_no4_buck"};
 	};
