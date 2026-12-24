@@ -1,0 +1,3 @@
+player createDiarySubject ["bravo_admin_zeus", "Bravo Admin Zeus"];
+private _text = "<br/><br/>If you are the logged-in or voted admin, you can click this link to immediately give yourself Zeus.<br/><br/><executeClose expression=""if (serverCommandAvailable '#logout') then {[player] call zen_common_fnc_createZeus; systemChat '[Bravo] Zeus granted to self';} else {systemChat '[Bravo] Failed to give Zeus: you are not an admin'};"">Give me Zeus!</executeClose>";
+player createDiaryRecord ["bravo_admin_zeus", ["Zeus Button", _text]];

@@ -609,3 +609,6 @@
 - SPEGUNS: added Kar 98k (12ga. conversion)
 - ITEMS: version > 2.14
 - EXTRAS: added MBT LAW and weapon case
+
+2026-12-24
+- ITEMS: added everpresent briefing tab allowing the admin to give themselves Zeus

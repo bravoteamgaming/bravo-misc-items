@@ -16,6 +16,10 @@ class CfgFunctions
 			class logToRPT{};
 			class modulePrecisionStrikeOnTarget{};
 			class precisionStrikeOverrideList{};
+			class briefingAddZeus
+			{
+				postInit = 1;
+			};
 		};
 	};
 };
