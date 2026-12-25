@@ -165,6 +165,8 @@ class cfgVehicles
 		hiddenSelectionsTextures[] = {"\A3\characters_f\common\data\coveralls_bandit_co.paa"};
 	};
 	
+	#include "ldffatigues.hpp"
+	
 	// ============= 3CB Warrior skins
 	class Tank_F;
 	class APC_Tracked_03_base_F : Tank_F

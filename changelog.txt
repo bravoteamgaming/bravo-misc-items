@@ -612,3 +612,8 @@
 
 2026-12-24
 - ITEMS: added everpresent briefing tab allowing the admin to give themselves Zeus
+
+2026-12-25
+- GEAR MISC: adjusted colour of M2017 and AMC equipment
+- GEAR MISC: added M2017 and AMC Boonie
+- GEAR MISC: added Combat Uniform Blouse and Combat Uniform Blouse Rolled variants of all existing Combat Uniform camos

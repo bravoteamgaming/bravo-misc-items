@@ -257,3 +257,12 @@
 			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_boonie_w81_co"};
 		};
 	};
+	class bravo_gm_boonie_r2017 : gm_ge_headgear_hat_boonie_oli
+	{
+		displayName = "Boonie Hat (M2017)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_boonie_r2017_co"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_boonie_r2017_co"};
+		};
+	};
