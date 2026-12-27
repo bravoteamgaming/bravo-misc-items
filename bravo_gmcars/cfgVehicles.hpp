@@ -215,7 +215,7 @@ class cfgVehicles
 				author = "NikkoJT";
 				displayName = "Bravo Team Racing";
 				factions[] = {"gm_fc_bu_civ","gm_fc_cs_civ","gm_fc_gc_civ","gm_fc_hu_civ","gm_fc_pl_civ","gm_fc_ro_civ","gm_fc_ur_civ","gm_fc_be_civ","gm_fc_ca_civ","gm_fc_dk_civ","gm_fc_fr_civ","gm_fc_ic_civ","gm_fc_it_civ","gm_fc_lu_civ","gm_fc_nl_civ","gm_fc_no_civ","gm_fc_po_civ","gm_fc_uk_civ","gm_fc_us_civ","gm_fc_gr_civ","gm_fc_tu_civ","gm_fc_ge_civ","gm_fc_sp_civ","gm_fc_au_civ","gm_fc_sz_civ","gm_fc_fi_civ","gm_fc_sw_civ"};
-				textures[] = {"\gm\gm_vehicles\gm_land\gm_wheeled\gm_p601\data\gm_p601_wheel_01_co.paa","\bravo_trabi_sport\assets\p601_bravo_ext_01_co.paa","\bravo_trabi_sport\assets\p601_bravo_ext_01_co.paa","\bravo_trabi_sport\assets\p601_bravo_ext_02_co.paa","\bravo_trabi_sport\assets\p601_bravo_ext_02_co.paa"};
+				textures[] = {"\gm\gm_vehicles\gm_land\gm_wheeled\gm_p601\data\gm_p601_wheel_01_co.paa","\bravo_gmcars\assets\p601_bravo_ext_01_co.paa","\bravo_gmcars\assets\p601_bravo_ext_01_co.paa","\bravo_gmcars\assets\p601_bravo_ext_02_co.paa","\bravo_gmcars\assets\p601_bravo_ext_02_co.paa"};
 			};
 		};
 	};
@@ -363,7 +363,7 @@ class cfgVehicles
 				displayName = "Bravo Team Racing";
 				materials[] = {"\gm\gm_vehicles\gm_land\gm_wheeled\gm_w123\data\gm_w123_rim_01_shiny.rvmat","\gm\gm_vehicles\gm_land\gm_wheeled\gm_w123\data\gm_w123_ext_01_shiny.rvmat","\gm\gm_vehicles\gm_land\gm_wheeled\gm_w123\data\gm_w123_ext_02_shiny.rvmat"};
 				factions[] = {"gm_fc_bu_civ","gm_fc_cs_civ","gm_fc_gc_civ","gm_fc_hu_civ","gm_fc_pl_civ","gm_fc_ro_civ","gm_fc_ur_civ","gm_fc_be_civ","gm_fc_ca_civ","gm_fc_dk_civ","gm_fc_fr_civ","gm_fc_ic_civ","gm_fc_it_civ","gm_fc_lu_civ","gm_fc_nl_civ","gm_fc_no_civ","gm_fc_po_civ","gm_fc_uk_civ","gm_fc_us_civ","gm_fc_gr_civ","gm_fc_tu_civ","gm_fc_ge_civ","gm_fc_sp_civ","gm_fc_au_civ","gm_fc_sz_civ","gm_fc_fi_civ","gm_fc_sw_civ"};
-				textures[] = {"\bravo_w123_hammer\assets\w123_bravo_ext_02_camo_co.paa","\bravo_w123_hammer\assets\w123_bravo_ext_01_camo_co.paa"};
+				textures[] = {"\bravo_gmcars\assets\w123_bravo_ext_02_camo_co.paa","\bravo_gmcars\assets\w123_bravo_ext_01_camo_co.paa"};
 			};
 			class bravo_pin
 			{
@@ -371,7 +371,7 @@ class cfgVehicles
 				displayName = "Doriane Pin";
 				materials[] = {"\gm\gm_vehicles\gm_land\gm_wheeled\gm_w123\data\gm_w123_rim_01_shiny.rvmat","\gm\gm_vehicles\gm_land\gm_wheeled\gm_w123\data\gm_w123_ext_01_shiny.rvmat","\gm\gm_vehicles\gm_land\gm_wheeled\gm_w123\data\gm_w123_ext_02_shiny.rvmat"};
 				factions[] = {"gm_fc_bu_civ","gm_fc_cs_civ","gm_fc_gc_civ","gm_fc_hu_civ","gm_fc_pl_civ","gm_fc_ro_civ","gm_fc_ur_civ","gm_fc_be_civ","gm_fc_ca_civ","gm_fc_dk_civ","gm_fc_fr_civ","gm_fc_ic_civ","gm_fc_it_civ","gm_fc_lu_civ","gm_fc_nl_civ","gm_fc_no_civ","gm_fc_po_civ","gm_fc_uk_civ","gm_fc_us_civ","gm_fc_gr_civ","gm_fc_tu_civ","gm_fc_ge_civ","gm_fc_sp_civ","gm_fc_au_civ","gm_fc_sz_civ","gm_fc_fi_civ","gm_fc_sw_civ"};
-				textures[] = {"\bravo_w123_hammer\assets\w123_bravo_ext_02_camo_co.paa","\bravo_w123_hammer\assets\w123_pin_ext_01_camo_co.paa"};
+				textures[] = {"\bravo_gmcars\assets\w123_bravo_ext_02_camo_co.paa","\bravo_gmcars\assets\w123_pin_ext_01_camo_co.paa"};
 			};
 		};
 		
