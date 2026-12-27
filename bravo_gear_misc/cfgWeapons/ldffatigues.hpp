@@ -186,6 +186,14 @@ class bravo_combatuniform_blouse_unsc : u_i_e_uniform_01_f
 		uniformClass = "bravo_combatuniform_blouse_unsc_unit";
 	};
 };
+class bravo_combatuniform_blouse_mm14 : u_i_e_uniform_01_f
+{
+	displayName = "Combat Uniform Blouse (MM-14)";
+	class ItemInfo : ItemInfo
+	{
+		uniformClass = "bravo_combatuniform_blouse_mm14_unit";
+	};
+};
 
 // =========================== ROLLED
 
@@ -375,5 +383,13 @@ class bravo_combatuniform_blouse_rolled_unsc : u_i_e_uniform_01_shortsleeve_f
 	class ItemInfo : ItemInfo
 	{
 		uniformClass = "bravo_combatuniform_blouse_rolled_unsc_unit";
+	};
+};
+class bravo_combatuniform_blouse_rolled_mm14 : u_i_e_uniform_01_shortsleeve_f
+{
+	displayName = "Combat Uniform Blouse (MM-14/Rolled)";
+	class ItemInfo : ItemInfo
+	{
+		uniformClass = "bravo_combatuniform_blouse_rolled_mm14_unit";
 	};
 };

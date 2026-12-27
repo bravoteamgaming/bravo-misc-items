@@ -423,6 +423,14 @@
 			uniformClass = "bravo_combatuniform_w81_unit";
 		};
 	};
+	class bravo_combatuniform_mm14 : u_i_combatuniform
+	{
+		displayName = "Combat Uniform (MM-14)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_mm14_unit";
+		};
+	};
 	
 	// =================== ROLLED
 	class bravo_combatuniform_short_cce : u_i_combatuniform_shortsleeve
@@ -607,6 +615,14 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_short_w81_unit";
+		};
+	};
+	class bravo_combatuniform_short_mm14 : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (MM-14/Rolled-Up)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_short_mm14_unit";
 		};
 	};
 	
@@ -812,6 +828,14 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_tactee_w81_ws_unit";
+		};
+	};
+	class bravo_combatuniform_tactee_mm14_ws : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (MM-14/Combat Shirt)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_tactee_mm14_ws_unit";
 		};
 	};
 	
@@ -1031,5 +1055,13 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_tshirt_w81_ws_unit";
+		};
+	};
+	class bravo_combatuniform_tshirt_mm14_ws : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (MM-14/T-Shirt)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_tshirt_mm14_ws_unit";
 		};
 	};

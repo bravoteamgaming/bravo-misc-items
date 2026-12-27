@@ -623,3 +623,4 @@
 
 2026-12-27
 - ITEMS: version > 2.15
+- GEAR MISC: added MM-14 Combat Uniform and Combat Uniform Blouse
