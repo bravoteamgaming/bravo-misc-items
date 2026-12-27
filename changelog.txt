@@ -620,3 +620,6 @@
 
 2026-12-26
 - GMCARS: fixed wrong texture paths for custom texture sources
+
+2026-12-27
+- ITEMS: version > 2.15
