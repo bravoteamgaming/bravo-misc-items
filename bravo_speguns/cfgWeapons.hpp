@@ -70,6 +70,7 @@ class CfgWeapons
 		SPE_Incremental_Reload_Delay[] = {2.3,0.4,1.16};
 		SPE_reloadMagazineSound = "SPE_k98_reload_altReload";
 		SPE_Incremental_Reload = 1;
+		muzzles[] = {"this", "SAFE"};
 		class SPE_Alt_Reloads{};
 		class WeaponSlotsInfo : WeaponSlotsInfo
 		{

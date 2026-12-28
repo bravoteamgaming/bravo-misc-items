@@ -140,21 +140,18 @@ class CfgMagazines
 	class bravo_1rnd_12x70_no4_buck : spe_5rnd_12x70_no4_buck
 	{
 		displayName = "12x70 1Rnd #4 Buckshot";
-		modelSpecialIsProxy = 0;
 		count = 1;
 		mass = 1;
 	};
 	class bravo_1rnd_12x70_pellets : spe_5rnd_12x70_pellets
 	{
 		displayName = "12x70 1Rnd 00 Buckshot";
-		modelSpecialIsProxy = 0;
 		count = 1;
 		mass = 1;
 	};
 	class bravo_1rnd_12x70_slug : spe_5rnd_12x70_slug
 	{
 		displayName = "12x70 1Rnd Slug";
-		modelSpecialIsProxy = 0;
 		count = 1;
 		mass = 1;
 	};
