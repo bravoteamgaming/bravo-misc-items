@@ -625,3 +625,6 @@
 - ITEMS: version > 2.15
 - GEAR MISC: added MM-14 Combat Uniform and Combat Uniform Blouse
 - GEAR MISC: adjusted texture of MM-14 BDU and PASGT
+
+2026-12-18
+- SPEGUNS: fixed a problem with the K98K 12g
