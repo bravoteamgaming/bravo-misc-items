@@ -31,7 +31,7 @@ class cfgSounds
 	class bravo_chrismasnade_sound
 	{
 		name = "So Here It Is";
-		sound[] = { "\bravo_extras\assets\sohereitis.ogg", 5, 1, 100 };
+		sound[] = { "\bravo_extras\assets\sohereitis.ogg", 5, 1, 500 };
 		titles[] = {};
 	};
 };
