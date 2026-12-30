@@ -15,6 +15,7 @@ class CfgFunctions
 			class create3CBSmoke{};
 			class glCUAS{};
 			class maawsFlechetteSubmunitions{};
+			class vbiedExplode{};
 		};
 	};
 };

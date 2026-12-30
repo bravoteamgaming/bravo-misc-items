@@ -616,4 +616,11 @@ class CfgAmmo
 		};
 	};
 	
+	class bo_mk82;
+	class bravo_bomb_250kg_invis : bo_mk82
+	{
+		model = "";
+		proxyShape = "";
+		whistleDist = 0;
+	};
 };

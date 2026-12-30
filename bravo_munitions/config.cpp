@@ -6,7 +6,7 @@ class CfgPatches
 		author = "NikkoJT";
 		url = "https://github.com/bravoteamgaming/bravo-misc-items";
 		requiredVersion = 2.00;
-		requiredAddons[] = {"A3_Data_F_Decade_Loadorder", "UK3CB_BAF_Weapons_Ammo", "rhs_main_loadorder", "rf_data_loadorder", "rhsusf_main_loadorder", "gm_weapons_launchers_strela", "gm_weapons_launchers_fim43", "UK3CB_Factions_Weapons_Khaybar", "gm_vehicles_land_tracked_gepard_ge_army_gepard"};
+		requiredAddons[] = {"A3_Data_F_Decade_Loadorder", "UK3CB_BAF_Weapons_Ammo", "rhs_main_loadorder", "rf_data_loadorder", "rhsusf_main_loadorder", "gm_weapons_launchers_strela", "gm_weapons_launchers_fim43", "UK3CB_Factions_Weapons_Khaybar", "gm_vehicles_land_tracked_gepard_ge_army_gepard", "gm_vehicles_land_wheeled_btr60_gc_army_btr60"};
 		units[] = {
 			"bravo_trapped_gun_mine_nato",
 			"bravo_trapped_gun_mine_natocw",
@@ -36,7 +36,10 @@ class CfgPatches
 			"bravo_aav9_irt_wdl",
 			"bravo_aav9_irt_des",
 			"bravo_aav9a1_ead_wdl",
-			"bravo_aav9a1_ead_des"
+			"bravo_aav9a1_ead_des",
+			"bravo_btr60pa_rcvbied_opf",
+			"bravo_btr60pa_rcvbied_blu",
+			"bravo_btr60pa_rcvbied_ind"
 		};
 		weapons[] = {
 			"bravo_fgm202",

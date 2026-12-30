@@ -90,4 +90,146 @@ class CfgVehicles
 	#include "airburst.hpp"
 	
 	#include "ifvirt.hpp"
+	
+	class gm_wheeled_APC_base;
+	class gm_btr60_base : gm_wheeled_APC_base
+	{
+		class Turrets;
+		class AnimationSources;
+	};
+	class gm_btr60pa_base : gm_btr60_base
+	{
+		class Turrets : Turrets
+		{
+			class CargoTurret_01;
+			class CargoTurret_02;
+			class CargoTurret_03;
+			class CargoTurret_04;
+			class CargoTurret_05;
+			class CargoTurret_06;
+			class CargoTurret_07;
+			class CargoTurret_08;
+			class CargoTurret_09;
+			class CargoTurret_10;
+			class CargoTurret_11;
+			class CargoTurret_12;
+			class CargoTurret_13;
+			class CargoTurret_14;
+			class CommanderTurret;
+		};
+		class EventHandlers;
+		class AnimationSources : AnimationSources
+		{
+			class armor_1_1_source;
+			class armor_1_2_source;
+			class CommanderTurret_SearchLightsMain_unhide_source;
+		};
+	};
+	class bravo_btr60pa_rcvbied_opf : gm_btr60pa_base
+	{
+		scope = 2;
+		scopeCurator = 2;
+		side = 0;
+		displayName = "BTR-60PA RC-VBIED";
+		displayNameShort = "BTR-60PA VBIED";
+		class UserActions{};
+		gm_insigniasdefaultnation = "gm_insignia_none";
+		gm_LicensePlate = "gm_licenseplate_none";
+		gm_LicensePlateDefaultDigits = "VA######";
+		gm_TacticalNumbersDefaultNumber = "####";
+		gm_TacticalSignsDefaultIcon = "gm_tacticalSign_none";
+		gm_TacticalNumbersFontNumbers = "gm_gc_schablonier_gry";
+		hiddenSelectionsTextures[] = {"\gm\gm_core\data\col\gm_core_ext_01_merdc_grn_co.paa","\gm\gm_core\data\col\gm_core_ext_01_merdc_grn_co.paa","\gm\gm_core\data\col\gm_core_ext_01_merdc_grn_co.paa","\gm\gm_core\data\col\gm_core_ext_01_merdc_grn_co.paa","\gm\gm_core\data\col\gm_core_ext_01_merdc_grn_co.paa","\gm\gm_core\data\col\gm_core_ext_01_merdc_grn_co.paa","\gm\gm_core\data\camo\gm_camonet_01_east_wdl_ca.paa"};
+		editorPreview = "gm\gm_vehicles\gm_land\gm_wheeled\gm_btr60\gm_gc_army_btr60\data\ui\preview_gm_gc_army_btr60pa.jpg";
+		editorSubcategory = "EdSubcat_Drones";
+		faction = "OPF_G_F";
+		class EventHandlers : EventHandlers
+		{
+			class bravo_munitions_eh
+			{
+				killed = "if (local (_this#0)) then {_this remoteExec ['bravo_fnc_vbiedexplode',2]}";
+			};
+		};
+		crew = "O_UAV_AI";
+		driverOpticsModel = "A3\drones_f\Weapons_F_Gamma\Reticle\UGV_01_Optics_Driver_F.p3d";
+		forceHideDriver = 1;
+		isUav = 1;
+		reportOwnPosition = 1;
+		uavCameraDriverDir = "periscope_00_dir";
+		uavCameraDriverPos = "periscope_00_pos";
+		driverForceOptics = 1;
+		memoryPointDriverOptics = "periscope_00_pos";
+		bravo_vbied_bombcount = 3;
+		bravo_vbied_bombclass = "";
+		weapons[] = {"CarHorn", "bravo_vbied_trigger"};
+		magazines[] = {"FakeMagazine"};
+		canHideDriver = -1;
+		driverInAction = "";
+		driverAction = "";
+		cargoProxyIndexes[] = {};
+		viewDriverInExternal = 0;
+		transportSoldier = 0;
+		cargoAction[] = {};
+		hideProxyInCombat = 0;
+		unitInfoType = "RscOptics_AV_driver";
+		getInProxyOrder[] = {11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24};
+		class Turrets : Turrets
+		{
+			class CargoTurret_01 : CargoTurret_01
+			{};
+			class CargoTurret_02 : CargoTurret_02
+			{};
+			class CargoTurret_03 : CargoTurret_03
+			{};
+			class CargoTurret_04 : CargoTurret_04
+			{};
+			class CargoTurret_05 : CargoTurret_05
+			{};
+			class CargoTurret_06 : CargoTurret_06
+			{};
+			class CargoTurret_07 : CargoTurret_07
+			{};
+			class CargoTurret_08 : CargoTurret_08
+			{};
+			class CargoTurret_09 : CargoTurret_09
+			{};
+			class CargoTurret_10 : CargoTurret_10
+			{};
+			class CargoTurret_11 : CargoTurret_11
+			{};
+			class CargoTurret_12 : CargoTurret_12
+			{};
+			class CargoTurret_13 : CargoTurret_13
+			{};
+			class CargoTurret_14 : CargoTurret_14
+			{};
+		};
+		class AnimationSources : AnimationSources
+		{
+			class armor_1_1_source : armor_1_1_source
+			{
+				initPhase = 1;
+			};
+			class armor_1_2_source : armor_1_2_source
+			{
+				initPhase = 1;
+			};
+			class CommanderTurret_SearchLightsMain_unhide_source : CommanderTurret_SearchLightsMain_unhide_source
+			{
+				initPhase = 0;
+			};
+		};
+	};
+	class bravo_btr60pa_rcvbied_blu : bravo_btr60pa_rcvbied_opf
+	{
+		side = 1;
+		faction = "BLU_G_F";
+		crew = "B_UAV_AI";
+	};
+	class bravo_btr60pa_rcvbied_ind : bravo_btr60pa_rcvbied_opf
+	{
+		side = 2;
+		faction = "IND_G_F";
+		crew = "I_UAV_AI";
+	};
 };

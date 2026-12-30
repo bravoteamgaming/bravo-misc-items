@@ -110,4 +110,19 @@ class cfgWeapons
 	};
 	
 	#include "ifvirt.hpp"
+	
+	class CarHorn;
+	class bravo_vbied_trigger : CarHorn
+	{
+		displayName = "VBIED TRIGGER";
+		drySound[] = {"",1,1,1};
+		magazines[] = {"FakeMagazine"};
+		class EventHandlers
+		{
+			class bravo_munitions_eh
+			{
+				fired = "(_this#0) setDamage 1";
+			};
+		};
+	};
 };

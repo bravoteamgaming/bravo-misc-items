@@ -634,3 +634,4 @@
 
 2026-12-30
 - ITEMS: version > 2.16
+- MUNITIONS: added BTR-60PA RC-VBIED (command-detonated explosive UGV) to FIA for each side
