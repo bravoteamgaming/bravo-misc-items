@@ -67,11 +67,18 @@ class CfgWeapons
 		SPE_GestureReload_Common_Sniper_OpeningBolt[] = {"SPE_k98_bolt_open"};
 		SPE_GestureReload_Common_Sniper_SingleBulletLoop[] = {"SPE_genericBoltAction_altReload_loop"};
 		SPE_Incremental_Reload_Animation[] = {"SPE_GestureReload_Common_Sniper_OpeningBolt","SPE_GestureReload_Common_Sniper_SingleBulletLoop","SPE_GestureReload_Common_Sniper_ClosingBolt"};
-		SPE_Incremental_Reload_Delay[] = {2.3,0.4,1.16};
+		SPE_Incremental_Reload_Delay[] = {2.3,0.8,1.16};
 		SPE_reloadMagazineSound = "SPE_k98_reload_altReload";
 		SPE_Incremental_Reload = 1;
-		muzzles[] = {"this", "SAFE"};
-		class SPE_Alt_Reloads{};
+		// SPE_Incremental_Reload_Function = "spe_altreloads_fnc_m37_incremental_loading";
+		// muzzles[] = {"this", "SAFE"};
+		class SPE_Alt_Reloads
+		{
+			class this
+			{
+				condition = "true";
+			};
+		};
 		class WeaponSlotsInfo : WeaponSlotsInfo
 		{
 			class MuzzleSlot{};

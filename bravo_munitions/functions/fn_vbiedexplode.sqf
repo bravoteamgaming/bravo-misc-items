@@ -11,3 +11,5 @@ for "_i" from 1 to _bombcount do {
 	_bomb setPosASL getPosASL _vehicle;
 	triggerAmmo _bomb;
 };
+
+deleteVehicleCrew _vehicle;
