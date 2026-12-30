@@ -56,6 +56,8 @@ class CfgWeapons
 	};
 	class bravo_k98k_12ga : SPE_K98
 	{
+		scope = 1; // TODO make this public once SPE patch fixes the incremental reload
+		scopeArsenal = 1;
 		baseWeapon = "bravo_k98k_12ga";
 		displayName = "Kar 98k (12ga. conversion)";
 		descriptionShort = "Single-shot shotgun<br />Caliber: 12ga.";
