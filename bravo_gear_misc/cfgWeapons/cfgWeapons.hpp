@@ -704,6 +704,8 @@ class cfgWeapons
 	
 	#include "ldffatigues.hpp"
 	
+	#include "cughillie.hpp"
+	
 	// =========== nightvision
 	class gm_ferod51_oli;
 	class bravo_ferod51_gen2_oli : gm_ferod51_oli

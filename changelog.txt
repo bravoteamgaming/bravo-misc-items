@@ -640,3 +640,4 @@
 2026-12-31
 - GEAR MISC: added Sand Combat Uniform/Blouse
 - GEAR MISC: adjusted texture of Sand PASGT
+- GEAR MISC: added Sand, Multicam, Tan, Olive ghillie suits
