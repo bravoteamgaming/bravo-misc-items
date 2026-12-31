@@ -190,6 +190,14 @@ class bravo_combatuniform_mm14 : ace_wardrobe_base_u_sleeves_down
 		{};
 	};
 };
+class bravo_combatuniform_snd : ace_wardrobe_base_u_sleeves_down
+{
+	class modifiableTo
+	{
+		class bravo_combatuniform_short_snd
+		{};
+	};
+};
 
 // ===========================
 
@@ -382,6 +390,14 @@ class bravo_combatuniform_short_mm14 : ace_wardrobe_base_u_sleeves_up
 	class modifiableTo
 	{
 		class bravo_combatuniform_mm14
+		{};
+	};
+};
+class bravo_combatuniform_short_snd : ace_wardrobe_base_u_sleeves_up
+{
+	class modifiableTo
+	{
+		class bravo_combatuniform_snd
 		{};
 	};
 };

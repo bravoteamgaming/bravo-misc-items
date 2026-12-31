@@ -160,7 +160,7 @@ class CfgVehicles
 		driverForceOptics = 1;
 		memoryPointDriverOptics = "periscope_00_pos";
 		bravo_vbied_bombcount = 3;
-		bravo_vbied_bombclass = "";
+		bravo_vbied_bombclass = "bravo_bomb_250kg_invis";
 		weapons[] = {"CarHorn", "bravo_vbied_trigger"};
 		magazines[] = {"FakeMagazine"};
 		canHideDriver = -1;
@@ -232,4 +232,131 @@ class CfgVehicles
 		faction = "IND_G_F";
 		crew = "I_UAV_AI";
 	};
+	
+	/*
+	class gm_m113a1_base;
+	class gm_m113a1dk_base : gm_m113a1_base
+	{
+		class Turrets;
+		class AnimationSources;
+	};
+	class gm_m113a1dk_apc_base : gm_m113a1dk_base
+	{
+		class EventHandlers;
+		class AnimationSources : AnimationSources
+		{
+			class MachineGunTurret_01_addonarmor_01_unhide;
+			class MachineGunTurret_01_addonarmor_02_unhide;
+			class MachineGunTurret_01_mount_unhide;
+			class MachineGunTurret_01_recoil_unhide;
+			class MainTurret_hatch_source;
+			class hatch_1_1_source;
+			class door_1_1_source;
+			class door_1_2_source;
+			class door_2_1_source;
+			class door_2_2_source;
+		};
+	};
+	class bravo_m113a1dk_rcvbied_blu : gm_m113a1dk_apc_base
+	{
+		scope = 2;
+		scopeCurator = 2;
+		side = 1;
+		displayName = "M113A1 RC-VBIED";
+		displayNameShort = "M113A1 VBIED";
+		class UserActions{};
+		hiddenSelectionsTextures[] = {"\gm\gm_core\data\col\gm_core_ext_01_merdc_grn_co.paa","\gm\gm_core\data\col\gm_core_ext_01_merdc_grn_co.paa","\gm\gm_core\data\col\gm_core_ext_01_merdc_grn_co.paa","\gm\gm_core\data\col\gm_core_ext_01_merdc_grn_co.paa","\gm\gm_core\data\col\gm_core_ext_01_merdc_grn_co.paa","\gm\gm_core\data\col\gm_core_ext_01_merdc_grn_co.paa","\gm\gm_core\data\camo\gm_camonet_01_east_wdl_ca.paa"};
+		editorPreview = "gm\gm_vehicles\gm_land\gm_tracked\gm_m113\gm_dk_army_m113\data\ui\preview_gm_dk_army_m113a1dk_apc.jpg";
+		editorSubcategory = "EdSubcat_Drones";
+		faction = "BLU_G_F";
+		class EventHandlers : EventHandlers
+		{
+			class bravo_munitions_eh
+			{
+				killed = "if (local (_this#0)) then {_this remoteExec ['bravo_fnc_vbiedexplode',2]}";
+			};
+		};
+		crew = "B_UAV_AI";
+		driverOpticsModel = "A3\drones_f\Weapons_F_Gamma\Reticle\UGV_01_Optics_Driver_F.p3d";
+		isUav = 1;
+		reportOwnPosition = 1;
+		uavCameraDriverDir = "peri_driver_01_dir";
+		uavCameraDriverPos = "peri_driver_01_pos";
+		animationSourceHatch = "";
+		memoryPointDriverOptics = "peri_driver_01_pos";
+		bravo_vbied_bombcount = 3;
+		bravo_vbied_bombclass = "bravo_bomb_250kg_invis";
+		weapons[] = {"CarHorn", "bravo_vbied_trigger"};
+		magazines[] = {"FakeMagazine"};
+		driverForceOptics = 1;
+		canHideDriver = 1;
+		forceHideDriver = 1;
+		driverInAction = "";
+		driverAction = "";
+		hideProxyInCombat = 1;
+		viewDriverInExternal = 1;
+		cargoProxyIndexes[] = {};
+		transportSoldier = 0;
+		cargoAction[] = {};
+		getInProxyOrder[] = {};
+		unitInfoType = "RscOptics_AV_driver";
+		class Turrets : Turrets
+		{};
+		class AnimationSources : AnimationSources
+		{
+			class MachineGunTurret_01_addonarmor_01_unhide : MachineGunTurret_01_addonarmor_01_unhide
+			{
+				initPhase = 0;
+			};
+			class MachineGunTurret_01_addonarmor_02_unhide : MachineGunTurret_01_addonarmor_02_unhide
+			{
+				initPhase = 0;
+			};
+			class MachineGunTurret_01_mount_unhide : MachineGunTurret_01_mount_unhide
+			{
+				initPhase = 0;
+			};
+			class MachineGunTurret_01_recoil_unhide : MachineGunTurret_01_recoil_unhide
+			{
+				initPhase = 0;
+			};
+			class MainTurret_hatch_source : MainTurret_hatch_source
+			{
+				initPhase = 0;
+			};
+			class hatch_1_1_source : hatch_1_1_source
+			{
+				source = "user";
+			};
+			class door_1_1_source : door_1_1_source
+			{
+				source = "user";
+			};
+			class door_1_2_source : door_1_2_source
+			{
+				source = "user";
+			};
+			class door_2_1_source : door_2_1_source
+			{
+				source = "user";
+			};
+			class door_2_2_source : door_2_2_source
+			{
+				source = "user";
+			};
+		};
+	};
+	class bravo_m113a1dk_rcvbied_opf : bravo_m113a1dk_rcvbied_blu
+	{
+		side = 0;
+		faction = "OPF_G_F";
+		crew = "O_UAV_AI";
+	};
+	class bravo_m113a1dk_rcvbied_ind : bravo_m113a1dk_rcvbied_blu
+	{
+		side = 2;
+		faction = "IND_G_F";
+		crew = "I_UAV_AI";
+	};
+	*/
 };

@@ -431,6 +431,14 @@
 			uniformClass = "bravo_combatuniform_mm14_unit";
 		};
 	};
+	class bravo_combatuniform_snd : u_i_combatuniform
+	{
+		displayName = "Combat Uniform (Sand)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_snd_unit";
+		};
+	};
 	
 	// =================== ROLLED
 	class bravo_combatuniform_short_cce : u_i_combatuniform_shortsleeve
@@ -623,6 +631,14 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_short_mm14_unit";
+		};
+	};
+	class bravo_combatuniform_short_snd : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (Sand/Rolled-Up)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_short_snd_unit";
 		};
 	};
 	
@@ -836,6 +852,14 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_tactee_mm14_ws_unit";
+		};
+	};
+	class bravo_combatuniform_tactee_snd_ws : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (Sand/Combat Shirt)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_tactee_snd_ws_unit";
 		};
 	};
 	
@@ -1063,5 +1087,13 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_tshirt_mm14_ws_unit";
+		};
+	};
+	class bravo_combatuniform_tshirt_snd_ws : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (Sand/T-Shirt)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_tshirt_snd_ws_unit";
 		};
 	};

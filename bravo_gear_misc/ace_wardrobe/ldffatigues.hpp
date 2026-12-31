@@ -190,6 +190,14 @@ class bravo_combatuniform_blouse_rolled_mm14 : ace_wardrobe_base_u_sleeves_up
 		{};
 	};
 };
+class bravo_combatuniform_blouse_rolled_snd : ace_wardrobe_base_u_sleeves_up
+{
+	class modifiableTo
+	{
+		class bravo_combatuniform_blouse_snd
+		{};
+	};
+};
 
 // ================== ROLLED
 
@@ -382,6 +390,14 @@ class bravo_combatuniform_blouse_rolled_mm14 : ace_wardrobe_base_u_sleeves_up
 	class modifiableTo
 	{
 		class bravo_combatuniform_blouse_mm14
+		{};
+	};
+};
+class bravo_combatuniform_blouse_rolled_snd : ace_wardrobe_base_u_sleeves_up
+{
+	class modifiableTo
+	{
+		class bravo_combatuniform_blouse_snd
 		{};
 	};
 };

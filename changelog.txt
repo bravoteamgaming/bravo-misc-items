@@ -636,3 +636,6 @@
 - ITEMS: version > 2.16
 - MUNITIONS: added BTR-60PA RC-VBIED (command-detonated explosive UGV) to FIA for each side
 - SPEGUNS: K98K 12ga hidden until a SPE-side script fix
+
+2026-12-31
+- GEAR MISC: added Sand Combat Uniform/Blouse
