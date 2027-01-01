@@ -439,6 +439,22 @@
 			uniformClass = "bravo_combatuniform_snd_unit";
 		};
 	};
+	class bravo_combatuniform_s09w : u_i_combatuniform
+	{
+		displayName = "Combat Uniform (Spanish M09 Woodland)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_s09w_unit";
+		};
+	};
+	class bravo_combatuniform_s09a : u_i_combatuniform
+	{
+		displayName = "Combat Uniform (Spanish M09 Arid)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_s09a_unit";
+		};
+	};
 	
 	// =================== ROLLED
 	class bravo_combatuniform_short_cce : u_i_combatuniform_shortsleeve
@@ -639,6 +655,22 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_short_snd_unit";
+		};
+	};
+	class bravo_combatuniform_short_s09w : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (Spanish M09 Woodland/Rolled-Up)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_short_s09w_unit";
+		};
+	};
+	class bravo_combatuniform_short_s09a : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (Spanish M09 Arid/Rolled-Up)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_short_s09a_unit";
 		};
 	};
 	
@@ -860,6 +892,22 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_tactee_snd_ws_unit";
+		};
+	};
+	class bravo_combatuniform_tactee_s09w_ws : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (Spanish M09 Woodland/Combat Shirt)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_tactee_s09w_ws_unit";
+		};
+	};
+	class bravo_combatuniform_tactee_s09a_ws : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (Spanish M09 Arid/Combat Shirt)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_tactee_s09a_ws_unit";
 		};
 	};
 	
@@ -1095,5 +1143,21 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_tshirt_snd_ws_unit";
+		};
+	};
+	class bravo_combatuniform_tshirt_s09w_ws : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (Spanish M09 Woodland/T-Shirt)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_tshirt_s09w_ws_unit";
+		};
+	};
+	class bravo_combatuniform_tshirt_s09a_ws : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (Spanish M09 Arid/T-Shirt)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_tshirt_s09a_ws_unit";
 		};
 	};

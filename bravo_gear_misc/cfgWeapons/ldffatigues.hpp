@@ -202,6 +202,22 @@ class bravo_combatuniform_blouse_snd : u_i_e_uniform_01_f
 		uniformClass = "bravo_combatuniform_blouse_snd_unit";
 	};
 };
+class bravo_combatuniform_blouse_s09w : u_i_e_uniform_01_f
+{
+	displayName = "Combat Uniform Blouse (Spanish M09 Woodland)";
+	class ItemInfo : ItemInfo
+	{
+		uniformClass = "bravo_combatuniform_blouse_s09w_unit";
+	};
+};
+class bravo_combatuniform_blouse_s09a : u_i_e_uniform_01_f
+{
+	displayName = "Combat Uniform Blouse (Spanish M09 Arid)";
+	class ItemInfo : ItemInfo
+	{
+		uniformClass = "bravo_combatuniform_blouse_s09a_unit";
+	};
+};
 
 // =========================== ROLLED
 
@@ -407,5 +423,21 @@ class bravo_combatuniform_blouse_rolled_snd : u_i_e_uniform_01_shortsleeve_f
 	class ItemInfo : ItemInfo
 	{
 		uniformClass = "bravo_combatuniform_blouse_rolled_snd_unit";
+	};
+};
+class bravo_combatuniform_blouse_rolled_s09w : u_i_e_uniform_01_shortsleeve_f
+{
+	displayName = "Combat Uniform Blouse (Spanish M09 Woodland/Rolled)";
+	class ItemInfo : ItemInfo
+	{
+		uniformClass = "bravo_combatuniform_blouse_rolled_s09w_unit";
+	};
+};
+class bravo_combatuniform_blouse_rolled_s09a : u_i_e_uniform_01_shortsleeve_f
+{
+	displayName = "Combat Uniform Blouse (Spanish M09 Arid/Rolled)";
+	class ItemInfo : ItemInfo
+	{
+		uniformClass = "bravo_combatuniform_blouse_rolled_s09a_unit";
 	};
 };
