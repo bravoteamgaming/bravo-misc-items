@@ -643,5 +643,5 @@
 - GEAR MISC: added Sand, Multicam, Tan, Olive ghillie suits
 
 2027-01-01
-- GEAR MISC: adjusted texture of M/84 MTP, olive, and MulticamRU
+- GEAR MISC: adjusted texture of M/84 MTP, khaki, and MulticamRU
 - GEAR MISC: added Spanish M09 Woodland and Spanish M09 Arid Combat Uniform/Blouse, Boonie, and PASGT
