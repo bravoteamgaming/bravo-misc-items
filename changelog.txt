@@ -645,3 +645,6 @@
 2027-01-01
 - GEAR MISC: adjusted texture of M/84 MTP, khaki, and MulticamRU
 - GEAR MISC: added Spanish M09 Woodland and Spanish M09 Arid Combat Uniform/Blouse, Boonie, and PASGT
+- GEAR MISC: adjusted texture of FAST Tan Cover and Combat Uniform Tan
+- GEAR MISC: added FAST Sand Cover
+- GEAR MISC: added team colour variants for FAST Sand, Khaki, White

@@ -52,25 +52,45 @@
 		displayName = "FAST Ballistic (MTP Cover/Headset/Blue Team)";
 		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_co.paa","\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\comtac_fg_co.paa","","","\bravo_gear_misc\assets\fs_cover_mtp_blue_co.paa",""};
 	};
-	class bravo_fast_tan_cover_headset : rhsusf_opscore_coy_cover
+	class bravo_fast_snd_cover_headset : rhsusf_opscore_coy_cover
+	{
+		displayName = "FAST Ballistic (Sand Cover/Headset)";
+		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_co.paa","\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\comtac_fg_co.paa","","","\bravo_gear_misc\assets\fs_cover_snd_co.paa",""};
+	};
+	class bravo_fast_snd_cover : rhsusf_opscore_coy_cover
+	{
+		displayName = "FAST Ballistic (Sand Cover)";
+		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_co.paa","","","","\bravo_gear_misc\assets\fs_cover_snd_co.paa",""};
+	};
+	class bravo_fast_snd_cover_headset_blue : rhsusf_opscore_coy_cover
+	{
+		displayName = "FAST Ballistic (Sand Cover/Headset/Blue Team)";
+		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_co.paa","\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\comtac_fg_co.paa","","","\bravo_gear_misc\assets\fs_cover_snd_blue_co.paa",""};
+	};
+	class bravo_fast_snd_cover_headset_red : rhsusf_opscore_coy_cover
+	{
+		displayName = "FAST Ballistic (Sand Cover/Headset/Red Team)";
+		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_co.paa","\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\comtac_fg_co.paa","","","\bravo_gear_misc\assets\fs_cover_snd_red_co.paa",""};
+	};
+	class bravo_fast_des_cover_headset : rhsusf_opscore_coy_cover
 	{
 		displayName = "FAST Ballistic (Tan Cover/Headset)";
-		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_co.paa","\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\comtac_fg_co.paa","","","\bravo_gear_misc\assets\fs_cover_tan_co.paa",""};
+		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_co.paa","\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\comtac_fg_co.paa","","","\bravo_gear_misc\assets\fs_cover_des_co.paa",""};
 	};
-	class bravo_fast_tan_cover : rhsusf_opscore_coy_cover
+	class bravo_fast_des_cover : rhsusf_opscore_coy_cover
 	{
 		displayName = "FAST Ballistic (Tan Cover)";
-		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_co.paa","","","","\bravo_gear_misc\assets\fs_cover_tan_co.paa",""};
+		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_co.paa","","","","\bravo_gear_misc\assets\fs_cover_des_co.paa",""};
 	};
-	class bravo_fast_tan_cover_headset_blue : rhsusf_opscore_coy_cover
+	class bravo_fast_des_cover_headset_blue : rhsusf_opscore_coy_cover
 	{
 		displayName = "FAST Ballistic (Tan Cover/Headset/Blue Team)";
-		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_co.paa","\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\comtac_fg_co.paa","","","\bravo_gear_misc\assets\fs_cover_tan_blue_co.paa",""};
+		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_co.paa","\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\comtac_fg_co.paa","","","\bravo_gear_misc\assets\fs_cover_des_blue_co.paa",""};
 	};
-	class bravo_fast_tan_cover_headset_red : rhsusf_opscore_coy_cover
+	class bravo_fast_des_cover_headset_red : rhsusf_opscore_coy_cover
 	{
 		displayName = "FAST Ballistic (Tan Cover/Headset/Red Team)";
-		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_co.paa","\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\comtac_fg_co.paa","","","\bravo_gear_misc\assets\fs_cover_tan_red_co.paa",""};
+		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_co.paa","\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\comtac_fg_co.paa","","","\bravo_gear_misc\assets\fs_cover_des_red_co.paa",""};
 	};
 	
 	class rhsusf_opscore_ut_pelt;
@@ -126,6 +146,16 @@
 		displayName = "FAST Ballistic (White Cover/Headset)";
 		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_fg_co.paa","\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\comtac_fg_co.paa","","","\bravo_gear_misc\assets\fs_cover_win_co.paa",""};
 	};
+	class bravo_fast_win_cover_headset_red : rhsusf_opscore_rg_cover
+	{
+		displayName = "FAST Ballistic (White Cover/Headset/Red Team)";
+		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_fg_co.paa","\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\comtac_fg_co.paa","","","\bravo_gear_misc\assets\fs_cover_win_blue_co.paa",""};
+	};
+	class bravo_fast_win_cover_headset_blue : rhsusf_opscore_rg_cover
+	{
+		displayName = "FAST Ballistic (White Cover/Headset/Blue Team)";
+		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_fg_co.paa","\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\comtac_fg_co.paa","","","\bravo_gear_misc\assets\fs_cover_win_red_co.paa",""};
+	};
 	class bravo_fast_win_cover : rhsusf_opscore_rg_cover
 	{
 		displayName = "FAST Ballistic (White Cover)";
@@ -160,6 +190,16 @@
 	{
 		displayName = "FAST Ballistic (Khaki Cover)";
 		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_fg_co.paa","","","","\bravo_gear_misc\assets\fs_cover_khk_co.paa",""};
+	};
+	class bravo_fast_khk_cover_headset_red : rhsusf_opscore_rg_cover
+	{
+		displayName = "FAST Ballistic (Khaki Cover/Headset/Red Team)";
+		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_fg_co.paa","\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\comtac_fg_co.paa","","","\bravo_gear_misc\assets\fs_cover_khk_red_co.paa",""};
+	};
+	class bravo_fast_khk_cover_headset_blue : rhsusf_opscore_rg_cover
+	{
+		displayName = "FAST Ballistic (Khaki Cover/Headset/Blue Team)";
+		hiddenSelectionsTextures[] = {"\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\opscore_fg_co.paa","\rhsusf\addons\rhsusf_infantry2\gear\head\opscore\data\comtac_fg_co.paa","","","\bravo_gear_misc\assets\fs_cover_khk_blue_co.paa",""};
 	};
 	class bravo_fast_amc_cover_headset : rhsusf_opscore_rg_cover
 	{

@@ -142,8 +142,16 @@ GEAR MISC
 	FAST Ballistic MM-14 Cover/Headset
 	FAST Ballistic Tan Cover/Headset
 	FAST Ballistic Tan Cover
+	FAST Ballistic Tan Cover/Headset/Blue Team
+	FAST Ballistic Tan Cover/Headset/Red Team
+	FAST Ballistic Sand Cover/Headset
+	FAST Ballistic Sand Cover
+	FAST Ballistic Sand Cover/Headset/Blue Team
+	FAST Ballistic Sand Cover/Headset/Red Team
 	FAST Ballistic Khaki Cover/Headset
 	FAST Ballistic Khaki Cover
+	FAST Ballistic Khaki Cover/Headset/Blue Team
+	FAST Ballistic Khaki Cover/Headset/Red Team
 	FAST Ballistic Multicam Cover/Headset
 	FAST Ballistic Multicam Cover
 	FAST Ballistic Multicam Cover/Headset/Blue Team
@@ -170,6 +178,8 @@ GEAR MISC
 	FAST Ballistic Urban Tan/Headset/Stickers
 	FAST Ballistic White Cover
 	FAST Ballistic White Cover/Headset
+	FAST Ballistic White Cover/Headset/Red Team
+	FAST Ballistic White Cover/Headset/Blue Team
 	FAST Ballistic RTA Digital Cover
 	FAST Ballistic RTA Digital Cover/Headset
 	FAST Ballistic DCCU Cover
