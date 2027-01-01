@@ -218,6 +218,14 @@ class bravo_combatuniform_blouse_s09a : u_i_e_uniform_01_f
 		uniformClass = "bravo_combatuniform_blouse_s09a_unit";
 	};
 };
+class bravo_combatuniform_blouse_jzl : u_i_e_uniform_01_f
+{
+	displayName = "Combat Uniform Blouse (Jazzle Camo)";
+	class ItemInfo : ItemInfo
+	{
+		uniformClass = "bravo_combatuniform_blouse_jzl_unit";
+	};
+};
 
 // =========================== ROLLED
 
@@ -439,5 +447,13 @@ class bravo_combatuniform_blouse_rolled_s09a : u_i_e_uniform_01_shortsleeve_f
 	class ItemInfo : ItemInfo
 	{
 		uniformClass = "bravo_combatuniform_blouse_rolled_s09a_unit";
+	};
+};
+class bravo_combatuniform_blouse_rolled_jzl : u_i_e_uniform_01_shortsleeve_f
+{
+	displayName = "Combat Uniform Blouse (Jazzle Camo/Rolled)";
+	class ItemInfo : ItemInfo
+	{
+		uniformClass = "bravo_combatuniform_blouse_rolled_jzl_unit";
 	};
 };

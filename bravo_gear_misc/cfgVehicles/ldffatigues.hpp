@@ -107,6 +107,10 @@ class bravo_combatuniform_blouse_s09a_unit : i_e_uniform_01_f
 {
 	hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\combatfatigues_top_s09a_co.paa","\bravo_gear_misc\assets\combatuniform_s09a_co.paa","\UK3CB_Factions\addons\UK3CB_Factions_CST\data\csat_f_gloves_co.paa"};
 };
+class bravo_combatuniform_blouse_jzl_unit : i_e_uniform_01_f
+{
+	hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\combatfatigues_top_jzl_co.paa","\bravo_gear_misc\assets\combatuniform_jzl_co.paa","\UK3CB_Factions\addons\UK3CB_Factions_CST\data\csat_f_gloves_co.paa"};
+};
 
 // ================= ROLLED
 
@@ -218,4 +222,8 @@ class bravo_combatuniform_blouse_rolled_s09w_unit : i_e_uniform_01_shortsleeve_f
 class bravo_combatuniform_blouse_rolled_s09a_unit : i_e_uniform_01_shortsleeve_f
 {
 	hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\combatfatigues_top_s09a_co.paa","\bravo_gear_misc\assets\combatuniform_s09a_co.paa"};
+};
+class bravo_combatuniform_blouse_rolled_jzl_unit : i_e_uniform_01_shortsleeve_f
+{
+	hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\combatfatigues_top_jzl_co.paa","\bravo_gear_misc\assets\combatuniform_jzl_co.paa"};
 };

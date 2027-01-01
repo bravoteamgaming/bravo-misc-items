@@ -455,6 +455,14 @@
 			uniformClass = "bravo_combatuniform_s09a_unit";
 		};
 	};
+	class bravo_combatuniform_jzl : u_i_combatuniform
+	{
+		displayName = "Combat Uniform (Jazzle Camo)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_jzl_unit";
+		};
+	};
 	
 	// =================== ROLLED
 	class bravo_combatuniform_short_cce : u_i_combatuniform_shortsleeve
@@ -671,6 +679,14 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_short_s09a_unit";
+		};
+	};
+	class bravo_combatuniform_short_jzl : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (Jazzle Camo/Rolled-Up)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_short_jzl_unit";
 		};
 	};
 	
@@ -908,6 +924,14 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_tactee_s09a_ws_unit";
+		};
+	};
+	class bravo_combatuniform_tactee_jzl_ws : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (Jazzle Camo/Combat Shirt)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_tactee_jzl_ws_unit";
 		};
 	};
 	
@@ -1159,5 +1183,13 @@
 		class itemInfo : itemInfo
 		{
 			uniformClass = "bravo_combatuniform_tshirt_s09a_ws_unit";
+		};
+	};
+	class bravo_combatuniform_tshirt_jzl_ws : u_i_combatuniform_shortsleeve
+	{
+		displayName = "Combat Uniform (Jazzle Camo/T-Shirt)";
+		class itemInfo : itemInfo
+		{
+			uniformClass = "bravo_combatuniform_tshirt_jzl_ws_unit";
 		};
 	};

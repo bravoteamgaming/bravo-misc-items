@@ -284,3 +284,12 @@
 			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_boonie_s09a_co"};
 		};
 	};
+	class bravo_gm_boonie_jzl : gm_ge_headgear_hat_boonie_oli
+	{
+		displayName = "Boonie Hat (Jazzle Camo)";
+		hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_boonie_jzl_co"};
+		class ItemInfo : ItemInfo
+		{
+			hiddenSelectionsTextures[] = {"\bravo_gear_misc\assets\bravo_gm_boonie_jzl_co"};
+		};
+	};

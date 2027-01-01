@@ -648,3 +648,4 @@
 - GEAR MISC: adjusted texture of FAST Tan Cover and Combat Uniform Tan
 - GEAR MISC: added FAST Sand Cover
 - GEAR MISC: added team colour variants for FAST Sand, Khaki, White
+- GEAR MISC: added Jazzle Camo Combat Uniform/Blouse and Boonie
